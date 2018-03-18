@@ -1,4 +1,4 @@
-### With Reverse Proxy (Secured with unique username and passwords for each)
+### With Reverse Proxy (Secured with unique username and passwords)
 **Note: `your-domain.com` is the same as entered when [secure_network.sh](https://github.com/rough007/CCF-VM/blob/master/scripts/secure_network.sh) was run and "Secure" means that `sudo certbot --nginx` was run at the end to setup valid SSL certificates**
 *  Access Kibana instance: 
     *  Secure  : `https://kibana.your-domain.com`
