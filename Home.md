@@ -23,7 +23,7 @@
 *  [Accessing Web Interfaces](https://github.com/rough007/CCF-VM/wiki/Accessing-Web-Interfaces)
 
 ## How to Login?
-*  [What are the credentials?](https://github.com/rough007/CCF-VM/wiki/Credentials)
+*  [Here are the credentials](https://github.com/rough007/CCF-VM/wiki/Credentials)
 
 ## How to collect, process and review data (turn bits and bytes into words and numbers)?
 *  [Tips for Collection, Processing and Analysis](https://github.com/rough007/CCF-VM/wiki/Analyzing-Data-in-Three-Easy-Steps)
