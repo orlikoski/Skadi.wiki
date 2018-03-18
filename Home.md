@@ -6,7 +6,8 @@
 *  OS Updates
 
 # Common Questions
-## [What are the recommended system specs?](https://github.com/rough007/CCF-VM/wiki/Recommended-System-Specifications)
+## What are the recommended system specs?
+*  [Recommend System Specs](https://github.com/rough007/CCF-VM/wiki/Recommended-System-Specifications)
 ## How do I install CCF-VM?
 *  [OpenSSL Signed Installation](https://github.com/rough007/CCF-VM/wiki/Installation:-OpenSSL-Signed-Installation-Guide)
 *  [Static OVF Image](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)
