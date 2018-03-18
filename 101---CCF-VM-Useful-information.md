@@ -1,12 +1,13 @@
 ## IP Address
 The IP address is set to DHCP
 
-## Static Image (OVF version)  
+## Credentials
+### Static Image (OVF version)  
 *  Credentials (for anything that requires them):
     *  Username: cdqr
     *  Password: Changemen0w!
 
-## OpenSSL Signed Installation
+### OpenSSL Signed Installation
 Strong credentials (for anything that requires them) are dynamically created at run-time and displayed at the end of the installation script for those that users requires (such as the initial TimeSketch username and password).
 
 ## Secure Networking Installation
