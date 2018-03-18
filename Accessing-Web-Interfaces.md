@@ -1,0 +1,20 @@
+### With Reverse Proxy (Secured with unique username and passwords for each)
+**Note: `your-domain.com` is the same as entered when [secure_network.sh](https://github.com/rough007/CCF-VM/blob/master/scripts/secure_network.sh) was run and "Secure" means that `sudo certbot --nginx` was run at the end to setup valid SSL certificates**
+*  Access Kibana instance: 
+    *  Secure  : `https://kibana.your-domain.com`
+    *  Unsecure: `http://kibana.your-domain.com`
+*  Access TimeSketch instance: 
+    *  Secure  : `https://timesketch.your-domain.com`
+    *  Unsecure: `http://timesketch.your-domain.com`
+*  Access Cerebro (ElasticSearch management instance): 
+    *  Secure  : `https://cerebro.your-domain.com`
+    *  Unsecure: `http://cerebro.your-domain.com`
+
+### No Reverse Proxy (Direct Access without security)
+**Note: This is not recommended for Cloud instances or anything that is accessed through the internet**
+*  Access Kibana instance: 
+    *  http://\<CCF-VM IP address or localhost\>:5601
+*  Access TimeSketch instance: 
+    *  http://\<CCF-VM IP address or localhost\>:5000
+*  Access Cerebro (ElasticSearch management instance): 
+    *  http://\<CCF-VM IP address or localhost\>:9000
