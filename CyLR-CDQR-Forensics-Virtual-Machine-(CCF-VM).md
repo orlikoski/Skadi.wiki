@@ -1,4 +1,4 @@
-Created and Maintained by Alan Orlikoski
+Created and Maintained by Alan Orlikoski  
 Developed by the DFIR Community
 
 ## What's New
