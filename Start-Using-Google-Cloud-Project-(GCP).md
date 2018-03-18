@@ -1,4 +1,3 @@
-## Start Using Google Cloud Project (GCP)
 *  Signup for GCP and create a project [Start Here](https://cloud.google.com/) free $300 to sign as of Jan 16, 2018
     *  Google Project Creation: https://cloud.google.com/resource-manager/docs/creating-managing-projects
     *  [GCP instructions](https://cloud.google.com/compute/docs/images/import-existing-image) **Start from 'Import the image to your custom images list'**  
