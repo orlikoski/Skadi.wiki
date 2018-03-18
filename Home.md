@@ -12,6 +12,9 @@
 *  [Static OVF Image](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)
 *  [Google Cloud Image](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)
 
+## How to get started with GCP?
+*  [Start Using GCP Guide](https://github.com/rough007/CCF-VM/wiki/Start-Using-Google-Cloud-Project-(GCP))
+
 ## How to setup secure networking?
 *  [Setup Secure Networking](https://github.com/rough007/CCF-VM/wiki/Setup-Secure-Networking)
 
