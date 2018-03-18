@@ -2,7 +2,7 @@
 The IP address is set to DHCP
 
 ## Credentials
-### Static Image (OVF version)  
+### [Static Image Installation](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)  
 *  Credentials (for anything that requires them):
     *  Username: cdqr
     *  Password: Changemen0w!
