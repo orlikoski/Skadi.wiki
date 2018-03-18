@@ -10,7 +10,7 @@ The IP address is set to DHCP
 ### OpenSSL Signed Installation
 Strong credentials (for anything that requires them) are dynamically created at run-time and displayed at the end of the installation script for those that users requires (such as the initial TimeSketch username and password).
 
-## Secure Networking Installation
+### Secure Networking Credentials (Kibana, TimeSketch, Cerebro behind Reverse Proxy)
 Strong credentials for the reverse proxy are dynamically created at run-time and displayed at the end of the installation script for Kibana, TimeSketch and Cerebro.
 
 
