@@ -7,25 +7,25 @@
 
 # Common Questions
 ## [What are the recommended system specs?](https://github.com/rough007/CCF-VM/wiki/Recommended-System-Specifications)
-## How to install CCF-VM?
+## How do I install CCF-VM?
 *  [OpenSSL Signed Installation](https://github.com/rough007/CCF-VM/wiki/Installation:-OpenSSL-Signed-Installation-Guide)
 *  [Static OVF Image](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)
 *  [Google Cloud Image](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)
 
-## How to get started with GCP?
+## How do I get started with GCP?
 *  [Start Using GCP Guide](https://github.com/rough007/CCF-VM/wiki/Start-Using-Google-Cloud-Project-(GCP))
 
-## How to setup secure networking?
+## How do I setup secure networking?
 *  [Setup Secure Networking](https://github.com/rough007/CCF-VM/wiki/Setup-Secure-Networking)
 
-## How to access the CCF-VM?
+## How do I access the CCF-VM?
 *  [Finding the IP Address](https://github.com/rough007/CCF-VM/wiki/IP-Address)
 *  [Accessing Web Interfaces](https://github.com/rough007/CCF-VM/wiki/Accessing-Web-Interfaces)
 
-## How to Login?
+## How do I Login?
 *  [Here are the credentials](https://github.com/rough007/CCF-VM/wiki/Credentials)
 
-## How to collect, process and review data (turn bits and bytes into words and numbers)?
+## How do I use CCF-VM to collect, process and review data (turn bits and bytes into words and numbers)?
 *  [Tips for Collection, Processing and Analysis](https://github.com/rough007/CCF-VM/wiki/Analyzing-Data-in-Three-Easy-Steps)
 
 ## Does it work with automation tools?
