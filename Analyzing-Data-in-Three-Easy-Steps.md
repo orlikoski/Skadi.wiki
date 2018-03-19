@@ -93,6 +93,3 @@ ElasticSearch export process duration was: 0:03:24.242369
 
 Total  duration was: 0:06:50.819390
 ```
-
-##  MORE SECTIONS IN THE USER GUIDE
-The following sections are in the User Guide and have more detailed information there
