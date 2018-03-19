@@ -1,3 +1,6 @@
+## Purpose
+The CCF-VM is a free, open source collection of tools that enables the collection, processing and advanced analysis of forensic artifacts and images.  It will operate on laptops, on-prem servers, the Cloud, and can be installed on top of hardened / gold disk images. This provides the everyone the ability to collect data and convert the bits and bytes to words and numbers. All of this enables the ability to rapidly answer, "Have I been hacked? Do I need to call for help?"
+
 # What's New
 *  Google Cloud Platform (GCP) Support!!!!
 *  CyLR 1.4.0
@@ -28,6 +31,9 @@
 
 ## How do I use CCF-VM to collect, process and review data (turn bits and bytes into words and numbers)?
 *  [Tips for Collection, Processing and Analysis](https://github.com/rough007/CCF-VM/wiki/Analyzing-Data-in-Three-Easy-Steps)
+
+## Are there any talks to listen to or slides to read about CCF-VM?
+*  [All talks and slides known of at this time](https://github.com/rough007/CCF-VM/wiki/Recorded-Talks-and-Slides-about-CCF-VM)
 
 ## Does it work with automation tools?
 *  [Coming Soon](https://github.com/rough007/CCF-VM/wiki/Enabling-Automation)
