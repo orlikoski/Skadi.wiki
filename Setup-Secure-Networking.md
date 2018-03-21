@@ -11,4 +11,10 @@ chmod +x /tmp/secure_networks.sh # Give it execute permissions
 
 
 # Secure the Web UI with HTTPS
-Automatically obtain, install and maintain valid SSL/TLS certificates for Kibana, TimeSketch and Cerebro
+Automatically obtain, install and maintain valid SSL/TLS certificates for Kibana, TimeSketch and Cerebro. This step does require that the server has valid DNS entries in order for Letsencrypt to validate the sites as legitimate.
+
+Letsencrypt is installed and able to encrypt these sites. It is not enabled by default  
+To start the Letsencrypt setup process type the following and follow the installation prompts:  
+```
+sudo certbot --nginx
+```
