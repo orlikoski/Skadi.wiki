@@ -52,8 +52,19 @@ sudo chown root:root /usr/local/bin/rc.py
 sudo chmod 755 /usr/local/bin/rc.py
 ```  
 
-Step Five: Enabling SUDO for `ottomate` for specific automation commands
-This creates a new group using `visudo` for the `automationadmin` group (which only has `ottomate` as a user). These steps create a new sudo group that doesn't require a second password (using RSA keypair) for specific commands that directly map to those commands allowed in the automation script `rc.py`.
-```
+# Step Five: Enabling SUDO for `ottomate` for specific automation commands
+This creates a new group using `visudo` for the `automationadmin` group (which only has `ottomate` as a user). These steps create a new sudo group that doesn't require a second password (since it uses RSA keypair and no password auth is allowed for this user) for specific commands that directly map to those commands allowed in the automation script `rc.py`. These commands are restricted to start/stop/restart specific services and restarting/stopping the server.
 
+### Steps to follow
+```
+sudo viso # This bring up a text editor (defaults to nano in CCF-VM)
+```    
+Add the following lines directly below: `# See sudoers(5) for more information on "#include" directives:`
+Save the file 
+```
+Cmnd_Alias MYAPP_CMNDS = /bin/systemctl restart timesketch, /bin/systemctl stop timesketch, /bin/systemctl restart elasticsearch, /bin/systemctl stop elasticsearch, /bin/systemctl restart logstash, /bin/systemctl stop logstash, /bin/systemctl restart kibana, /bin/systemctl stop kibana, /bin/systemctl restart celery, /bin/systemctl stop celery, /bin/systemctl restart cerebro, /bin/systemctl stop cerebro, /bin/systemctl restart redis, /bin/systemctl stop redis, /sbin/shutdown -r now, /sbin/shutdown -h now
+%automationadmin ALL=(ALL:ALL) NOPASSWD:MYAPP_CMNDS
 ```  
+# Step Six: Confirming it's working
+Run the following tests from the same terminal on CCF-VM
+
