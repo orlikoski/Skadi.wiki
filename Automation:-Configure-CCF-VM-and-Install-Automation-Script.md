@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 # Step One: Create user and group
 The first step is to create an automation group and a new user to put in that group for the automation system to use
 
@@ -66,5 +64,5 @@ Cmnd_Alias MYAPP_CMNDS = /bin/systemctl restart timesketch, /bin/systemctl stop 
 %automationadmin ALL=(ALL:ALL) NOPASSWD:MYAPP_CMNDS
 ```  
 # Step Six: Confirming it's working
-Run the following tests from the same terminal on CCF-VM
+[Automation: Verify Server Configuration](https://github.com/rough007/CCF-VM/wiki/Automation:-Verify-Server-Configuration)
 
