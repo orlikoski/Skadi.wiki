@@ -4,7 +4,7 @@ The first step is to create an automation group and a new user to put in that gr
 
 ```
 sudo addgroup automationadmin # Create automation group
-sudo adduser ottomate --disabled-password --shell /bin/bash # Create automation user: follow prompts to enter password and user information
+sudo adduser ottomate --disabled-password --shell /bin/bash # Create automation user: follow prompts to enter user information
 sudo usermod -aG automationadmin ottomate # Add user to automation group
 ```  
 Create user `/home/ottomate/.ssh/` directory  
