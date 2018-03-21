@@ -52,7 +52,7 @@ sudo chown root:root /usr/local/bin/rc.py
 sudo chmod 755 /usr/local/bin/rc.py
 ```  
 
-# Step Five: Enabling SUDO for `ottomate` for specific automation commands
+# Step Five: Restricting `sudo` commands
 This creates a new group using `visudo` for the `automationadmin` group (which only has `ottomate` as a user). These steps create a new sudo group that doesn't require a second password (since it uses RSA keypair and no password auth is allowed for this user) for specific commands that directly map to those commands allowed in the automation script `rc.py`. These commands are restricted to start/stop/restart specific services and restarting/stopping the server.
 
 ### Steps to follow
