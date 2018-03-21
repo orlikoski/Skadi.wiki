@@ -58,7 +58,7 @@ The script that enables automation integration to CCF-VM is found in [rc.py](htt
 
 ### Steps to follow
 ```
-wget -o /tmp/rc.py <link to rc.py>
+wget -o /tmp/rc.py https://raw.githubusercontent.com/rough007/CCF-VM/automation/scripts/rc.py
 sudo mkdir -p /var/lib/automation/
 sudo mv /tmp/rc.py /var/lib/automation/rc.py
 sudo chown root:root /usr/local/bin/rc.py
