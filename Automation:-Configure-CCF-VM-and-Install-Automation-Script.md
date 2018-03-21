@@ -32,7 +32,14 @@ sudo chown ottomate:ottomate /tmp/otto_rsa.pub
 # Step Three: Place RSA keys
 The public key from `/tmp/otto_rsa.pub` is placed into the `/home/ottomate/.ssh/authorized_keys` file prepended with `command="/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc <rsa_pub_key>`
 
-This authorized this key pair to authenticate as the `ottomate` user and is only allowed to execute `/usr/local/bin/rc.py ${SSH_ORIGINAL_COMMAND#*}`.  It cannot be used to log in as the user. The rights of the user are restricted and there is input validation in `rc.py` to minimize the risk from command injections.
+This authorized this key pair to authenticate as the `ottomate` user and is only allowed to execute `/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND`.  It cannot be used to log in as the user. The rights of the user are restricted and there is input validation in `rc.py` to minimize the risk from command injections.  
+
+**NOTE: Command injections into $SSH_ORIGINAL_COMMAND are limited but not eliminated. The RSA keypair and account restrictions minimize the risk but if the RSA keypair is compromised then command injection is possible.**
+
+For more details and to understand the risks please read these sites
+* https://security.stackexchange.com/questions/118688/security-of-only-allowing-a-few-vetted-commands-using-ssh-original-command
+* https://research.kudelskisecurity.com/2013/05/14/restrict-ssh-logins-to-a-single-command/
+* https://binblog.info/2008/10/20/openssh-going-flexible-with-forced-commands/
 
 ### Steps to follow
 ```
