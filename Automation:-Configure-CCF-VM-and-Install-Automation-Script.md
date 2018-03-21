@@ -79,7 +79,7 @@ This creates a new group using `visudo` for the `automationadmin` group (which o
 
 ### Steps to follow
 ```
-sudo viso # This bring up a text editor (defaults to nano in CCF-VM)
+sudo visudo # This bring up a text editor (defaults to nano in CCF-VM)
 ```    
 Add the following lines directly below: `# See sudoers(5) for more information on "#include" directives:`  
 Save the changes and exit file 
