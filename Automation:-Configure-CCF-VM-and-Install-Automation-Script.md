@@ -43,7 +43,7 @@ For more details and to understand the risks please read these sites
 
 ### Steps to follow
 ```
-echo command=\"/usr/local/bin/rc.py \$SSH_ORIGINAL_COMMAND\",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
+echo command=\"/var/lib/automation/rc.py \$SSH_ORIGINAL_COMMAND\",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
 sudo chown -R ottomate:ottomate /home/ottomate/.ssh
 sudo chmod 644 /home/ottomate/.ssh/authorized_keys
 ```
