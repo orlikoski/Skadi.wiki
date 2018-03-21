@@ -1,4 +1,4 @@
-Steps
+UNDER CONSTRUCTION
 
 The first step is to create an automation group and a new user to put in that group  
 
@@ -21,8 +21,7 @@ sudo chown ottomate:ottomate /tmp/otto_rsa.pub
 ```  
 Append public key from `/tmp/otto_rsa.pub` into `/home/ottomate/.ssh/authorized_keys`  
 ```
-sudo touch /home/ottomate/.ssh/authorized_keys
+echo command=\"/usr/local/bin/rc.py \$SSH_ORIGINAL_COMMAND\#\*\",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
 sudo chown ottomate:ottomate /home/ottomate/.ssh/authorized_keys
 sudo chmod 644 /home/ottomate/.ssh/authorized_keys
-cat /tmp/otto_rsa.pub |sudo tee -a /home/ottomate/.ssh/authorized_keys
 ```
