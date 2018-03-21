@@ -30,7 +30,7 @@ sudo chown ottomate:ottomate /tmp/otto_rsa.pub
 ```  
 
 # Step Three: Place RSA keys
-The public key from `/tmp/otto_rsa.pub` is placed into the `/home/ottomate/.ssh/authorized_keys` file prepended with `command="/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc <rsa_pub_key>`
+The public key from `/tmp/otto_rsa.pub` is placed into the `/home/ottomate/.ssh/authorized_keys` file prepended with `command="/var/lib/automation/rc.py $SSH_ORIGINAL_COMMAND",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc <rsa_pub_key>`
 
 This authorized this key pair to authenticate as the `ottomate` user and is only allowed to execute `/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND`.  It cannot be used to log in as the user. The rights of the user are restricted and there is input validation in `rc.py` to minimize the risk from command injections.  
 
