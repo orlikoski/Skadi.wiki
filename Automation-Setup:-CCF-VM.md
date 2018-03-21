@@ -34,10 +34,20 @@ The public key from `/tmp/otto_rsa.pub` is placed into the `/home/ottomate/.ssh/
 
 This authorized this key pair to authenticate as the `ottomate` user and is only allowed to execute `/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND#*`.  It cannot be used to log in as the user. The rights of the user are restricted and there is input validation in `rc.py` to minimize the risk from command injections.
 
-Append 
+### Steps to follow
 ```
 echo command=\"/usr/local/bin/rc.py \$SSH_ORIGINAL_COMMAND\#\*\",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
 sudo chown ottomate:ottomate /home/ottomate/.ssh/authorized_keys
 sudo chmod 644 /home/ottomate/.ssh/authorized_keys
 ```
 
+# Step Four: Install CCF-VM Automation Script
+The script that enables automation integration to CCF-VM is found in [rc.py](www.google.com).  It needs to be placed in `/usr/local/bin/rc.py` executable by the `ottomate` user.
+
+### Steps to follow
+```
+wget -o /tmp/rc.py <link to rc.py>
+sudo mv /tmp/rc.py /usr/local/bin/rc.py
+sudo chown root:root /usr/local/bin/rc.py
+sudo chmod 755 /usr/local/bin/rc.py
+```
