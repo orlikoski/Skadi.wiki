@@ -1,4 +1,4 @@
-Must complete the steps to setup the CCF-VM automation script found on [Automation-Setup: CCF-VM](https://github.com/rough007/CCF-VM/wiki/Automation-Setup:-CCF-VM) prior to running these tests
+Must complete the steps to setup the CCF-VM automation script found on [Automation-Setup: CCF-VM](https://github.com/rough007/CCF-VM/wiki/Automation:-Configure-CCF-VM-and-Install-Automation-Script) prior to running these tests
 
 # Testing OS Commands
 ### Stop a Service (and the expected response)
