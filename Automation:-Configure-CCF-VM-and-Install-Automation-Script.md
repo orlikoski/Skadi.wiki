@@ -14,7 +14,9 @@ sudo chmod 700 /home/ottomate/.ssh/
 ```  
 
 # Step Two: Create RSA key
-Saved as `/tmp/otto_rsa` (private key) and `/tmp/otto_rsa.pub` (public key). These are very important and sensitive so transport securely. 
+Saved as `/tmp/otto_rsa` (private key) and `/tmp/otto_rsa.pub` (public key). These are very important and sensitive so transport securely.   
+
+[SSH FAQ](https://www.ssh.com/ssh/key/) contains more information on using RSA keys for SSH authentication
 
 The private key + password is how the automation system authenticates to CCF-VM as `ottomate`.
 The user will not be able to use password authentication (on purpose)
