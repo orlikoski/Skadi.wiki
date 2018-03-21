@@ -32,12 +32,12 @@ sudo chown ottomate:ottomate /tmp/otto_rsa.pub
 # Step Three: Place RSA keys
 The public key from `/tmp/otto_rsa.pub` is placed into the `/home/ottomate/.ssh/authorized_keys` file prepended with `command="/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND#*",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc <rsa_pub_key>`
 
-This authorized this key pair to authenticate as the `ottomate` user and is only allowed to execute `/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND#*`.  It cannot be used to log in as the user. The rights of the user are restricted and there is input validation in `rc.py` to minimize the risk from command injections.
+This authorized this key pair to authenticate as the `ottomate` user and is only allowed to execute `/usr/local/bin/rc.py ${SSH_ORIGINAL_COMMAND#*}`.  It cannot be used to log in as the user. The rights of the user are restricted and there is input validation in `rc.py` to minimize the risk from command injections.
 
 ### Steps to follow
 ```
-echo command=\"/usr/local/bin/rc.py \$SSH_ORIGINAL_COMMAND\#\*\",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
-sudo chown ottomate:ottomate /home/ottomate/.ssh/authorized_keys
+echo command=\"/usr/local/bin/rc.py \$\{SSH_ORIGINAL_COMMAND\#\*\}",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
+sudo chown -R ottomate:ottomate /home/ottomate/.ssh
 sudo chmod 644 /home/ottomate/.ssh/authorized_keys
 ```
 
