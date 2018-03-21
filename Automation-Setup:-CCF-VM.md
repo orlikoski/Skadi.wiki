@@ -21,5 +21,8 @@ sudo chown ottomate:ottomate /tmp/otto_rsa.pub
 ```  
 Append public key from `/tmp/otto_rsa.pub` into `/home/ottomate/.ssh/authorized_keys`  
 ```
+sudo touch /home/ottomate/.ssh/authorized_keys
+sudo chown ottomate:ottomate /home/ottomate/.ssh/authorized_keys
+sudo chmod 644 /home/ottomate/.ssh/authorized_keys
 cat /tmp/otto_rsa.pub |sudo tee -a /home/ottomate/.ssh/authorized_keys
 ```
