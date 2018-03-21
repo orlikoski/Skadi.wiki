@@ -33,3 +33,30 @@ Verify TimeSketch service is started
 ~$ systemctl is-active timesketch
 active
 ```
+
+### Restart the server
+**WARNING!!! THIS WILL RESTART THE SERVER**
+```
+~$ ssh -t -i otto_rsa ottomate@10.1.0.43 os --server restart
+Executing Operating System command
+Attempting to stop or restart the server
+WARNING!! There will not be any acknowledgment if this worked due to stopping the server
+WARNING!! This requires sudo privledges and the process will hang if a password is required
+WARNING!! It is advised to only use this function with key-pair authentication
+Attempting to restart the server
+sudo shutdown -r now
+```
+
+### Stop the server
+**WARNING!!! THIS WILL STOP THE SERVER**
+```
+~$ ssh -t -i otto_rsa ottomate@10.1.0.43 os --server stop
+Executing Operating System command
+Attempting to stop or restart the server
+WARNING!! There will not be any acknowledgment if this worked due to stopping the server
+WARNING!! This requires sudo privledges and the process will hang if a password is required
+WARNING!! It is advised to only use this function with key-pair authentication
+Attempting to restart the server
+sudo shutdown -r now
+```
+
