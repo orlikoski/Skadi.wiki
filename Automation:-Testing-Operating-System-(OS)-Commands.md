@@ -1,3 +1,20 @@
+### OS Help (and the expected response)
+```
+~$ ssh -t -i otto_rsa ottomate@localhost os --help
+usage: rc.py os [-h]
+                [--server {restart,stop} | --service action service_names]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --server {restart,stop}
+                        Restart or Stop Server
+  --service action service_names
+                        Control System Services. Actions: 'start' 'stop'
+                        'restart'. The service name(s) must be space
+                        delimited, if more than one, and Base64 encoded
+Connection to localhost closed.
+```  
+
 ### Stop a Service (and the expected response)
 ```
 ~$ ssh -t -i otto_rsa ottomate@localhost os --service stop $(echo timesketch|base64)
