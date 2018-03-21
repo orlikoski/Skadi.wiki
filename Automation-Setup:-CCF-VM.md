@@ -13,7 +13,7 @@ Create user `/home/ottomate/.ssh/` directory
 ```
 sudo mkdir -p /home/ottomate/.ssh/
 sudo chmod 700 /home/ottomate/.ssh/
-```
+```  
 
 # Step Two: Create RSA key
 Saved as `/tmp/otto_rsa` (private key) and `/tmp/otto_rsa.pub` (public key). These are very important and sensitive so transport securely. 
@@ -50,4 +50,10 @@ wget -o /tmp/rc.py <link to rc.py>
 sudo mv /tmp/rc.py /usr/local/bin/rc.py
 sudo chown root:root /usr/local/bin/rc.py
 sudo chmod 755 /usr/local/bin/rc.py
+```  
+
+Step Five: Enabling SUDO for `ottomate` for specific automation commands
+This creates a new group using `visudo` for the `automationadmin` group (which only has `ottomate` as a user). These steps create a new sudo group that doesn't require a second password (using RSA keypair) for specific commands that directly map to those commands allowed in the automation script `rc.py`.
 ```
+
+```  
