@@ -38,4 +38,4 @@ It provides everyone the ability to collect data and convert the bits and bytes 
 *  [All talks and slides known of at this time](https://github.com/rough007/CCF-VM/wiki/Recorded-Talks-and-Slides-about-CCF-VM)
 
 ## Does it work with automation tools?
-*  [Coming Soon](https://github.com/rough007/CCF-VM/wiki/Enabling-Automation)
+*  [Coming Soon](https://github.com/rough007/CCF-VM/wiki/Automation-101:-Start-Here)
