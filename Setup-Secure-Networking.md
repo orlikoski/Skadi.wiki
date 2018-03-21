@@ -1,5 +1,13 @@
 # Install Reverse Proxy with Authentication
-Place the CCF-VM behind a reverse proxy with a custom domain name with authentication for Kibana, TimeSketch and Cerebro
+Place the CCF-VM behind an authenticated reverse proxy with a custom domain name with authentication for Kibana, TimeSketch and Cerebro.  All usernames and passwords are dynamically created at run-time and shown at the end of the script.
+
+Use the [secure_network.sh](https://github.com/rough007/CCF-VM/blob/master/scripts/secure_network.sh) script to install and configure the required components.
+Commands to run
+```
+wget -O /tmp/secure_networks.sh https://github.com/rough007/CCF-VM/blob/master/scripts/secure_network.sh # Download the script
+chmod +x /tmp/secure_networks.sh # Give it execute permissions
+/tmp/secure_networks.sh # Run the script and sudo privileges are required to install the components
+```
 
 
 # Secure the Web UI with HTTPS
