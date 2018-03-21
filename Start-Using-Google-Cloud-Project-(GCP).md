@@ -1,4 +1,4 @@
-*  Signup for GCP and create a project [Start Here](https://cloud.google.com/) free $300 to sign as of Jan 16, 2018
+*  Signup for GCP and create a project [Start Here](https://cloud.google.com/). As of January 16, 2018, users are provided a $300 credit from Google that lasts for 12 months to run GCP instances
     *  Google Project Creation: https://cloud.google.com/resource-manager/docs/creating-managing-projects
     *  [GCP instructions](https://cloud.google.com/compute/docs/images/import-existing-image) **Start from 'Import the image to your custom images list'**  
     *  [Fantastic video showing exactly howto build GCP instance starting from the raw disk image](https://youtu.be/YlcR6ZLebTM?t=827)  
