@@ -48,6 +48,11 @@ sudo chown -R ottomate:ottomate /home/ottomate/.ssh
 sudo chmod 644 /home/ottomate/.ssh/authorized_keys
 ```
 
+# Step ??: Remove `/tmp/otto_rsa` and `/tmp/otto_rsa.pub` after saving them somewhere  
+```
+sudo rm -rf /tmp/otto_*
+```
+
 # Step Four: Install CCF-VM Automation Script
 The script that enables automation integration to CCF-VM is found in [rc.py](https://github.com/rough007/CCF-VM/blob/automation/scripts/rc.py).  It needs to be placed in `/var/lib/automation/rc.py` and executable by the `ottomate` user.
 
