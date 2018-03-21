@@ -1,7 +1,9 @@
-UNDER CONSTRUCTION
+# UNDER CONSTRUCTION
 
-The first step is to create an automation group and a new user to put in that group  
+# Step One: Create user and group
+The first step is to create an automation group and a new user to put in that group for the automation system to use
 
+### Steps to follow
 ```
 sudo addgroup automationadmin # Create automation group
 sudo adduser ottomate --disabled-password --shell /bin/bash # Create automation user: follow prompts to enter user information
@@ -12,16 +14,30 @@ Create user `/home/ottomate/.ssh/` directory
 sudo mkdir -p /home/ottomate/.ssh/
 sudo chmod 700 /home/ottomate/.ssh/
 ```
-Create RSA key and as `/tmp/otto_rsa` (private key) and `/tmp/otto_rsa.pub` (public key)
+
+# Step Two: Create RSA key
+Saved as `/tmp/otto_rsa` (private key) and `/tmp/otto_rsa.pub` (public key). These are very important and sensitive so transport securely. 
+
+The private key + password is how the automation system authenticates to CCF-VM as `ottomate`.
+The user will not be able to use password authentication (on purpose)
+ 
+### Steps to follow: 
 ```
 ssh-keygen -t rsa -b 4096 -C ottomate -f /tmp/otto_rsa # Enter strong password 2x and record it
 chmod 600 /tmp/otto_rsa
 chmod 644 /tmp/otto_rsa.pub
 sudo chown ottomate:ottomate /tmp/otto_rsa.pub
 ```  
-Append public key from `/tmp/otto_rsa.pub` into `/home/ottomate/.ssh/authorized_keys`  
+
+# Step Three: Place RSA keys
+The public key from `/tmp/otto_rsa.pub` is placed into the `/home/ottomate/.ssh/authorized_keys` file prepended with `command="/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND#*",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc <rsa_pub_key>`
+
+This authorized this key pair to authenticate as the `ottomate` user and is only allowed to execute `/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND#*`.  It cannot be used to log in as the user. The rights of the user are restricted and there is input validation in `rc.py` to minimize the risk from command injections.
+
+Append 
 ```
 echo command=\"/usr/local/bin/rc.py \$SSH_ORIGINAL_COMMAND\#\*\",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
 sudo chown ottomate:ottomate /home/ottomate/.ssh/authorized_keys
 sudo chmod 644 /home/ottomate/.ssh/authorized_keys
 ```
+
