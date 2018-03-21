@@ -1,0 +1,21 @@
+Steps
+
+The first step is to create an automation group and a new user to put in that group  
+
+```
+sudo addgroup automationadmin # Create automation group
+sudo adduser ottomate --disabled-password --shell /bin/bash # Create automation user: follow prompts to enter password and user information
+sudo usermod -aG automationadmin ottomate # Add user to automation group
+```  
+Create user `/home/ottomate/.ssh/` directory  
+```
+sudo mkdir -p /home/ottomate/.ssh/
+```
+Create RSA key and as `/tmp/otto_rsa` (private key) and `/tmp/otto_rsa.pub` (public key)
+```
+ssh-keygen -t rsa -b 4096 -C ottomate -f /tmp/otto_rsa # Enter strong password 2x and record it
+```  
+Append public key from `/tmp/otto_rsa.pub` into `/home/ottomate/.ssh/authorized_keys`  
+```
+cat /tmp/otto_rsa.pub |sudo tee -a /home/ottomate/.ssh/authorized_keys
+```
