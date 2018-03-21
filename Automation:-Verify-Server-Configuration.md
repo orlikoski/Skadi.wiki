@@ -57,6 +57,6 @@ WARNING!! There will not be any acknowledgment if this worked due to stopping th
 WARNING!! This requires sudo privledges and the process will hang if a password is required
 WARNING!! It is advised to only use this function with key-pair authentication
 Attempting to restart the server
-sudo shutdown -r now
+sudo shutdown -h now
 ```
 
