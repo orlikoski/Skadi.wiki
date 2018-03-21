@@ -30,37 +30,28 @@ sudo chown ottomate:ottomate /tmp/otto_rsa.pub
 ```  
 
 # Step Three: Place RSA keys
-The public key from `/tmp/otto_rsa.pub` is placed into the `/home/ottomate/.ssh/authorized_keys` file prepended with `command="/usr/local/bin/rc.py ${SSH_ORIGINAL_COMMAND#*}",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc <rsa_pub_key>`
+The public key from `/tmp/otto_rsa.pub` is placed into the `/home/ottomate/.ssh/authorized_keys` file prepended with `command="/usr/local/bin/rc.py $SSH_ORIGINAL_COMMAND",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc <rsa_pub_key>`
 
 This authorized this key pair to authenticate as the `ottomate` user and is only allowed to execute `/usr/local/bin/rc.py ${SSH_ORIGINAL_COMMAND#*}`.  It cannot be used to log in as the user. The rights of the user are restricted and there is input validation in `rc.py` to minimize the risk from command injections.
 
 ### Steps to follow
 ```
-echo command=\"/usr/local/bin/rc.py \$\{SSH_ORIGINAL_COMMAND\#\*\}\",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
+echo command=\"/usr/local/bin/rc.py \$SSH_ORIGINAL_COMMAND\",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-user-rc $(cat /tmp/otto_rsa.pub) |sudo tee -a /home/ottomate/.ssh/authorized_keys
 sudo chown -R ottomate:ottomate /home/ottomate/.ssh
 sudo chmod 644 /home/ottomate/.ssh/authorized_keys
 ```
 
 # Step Four: Install CCF-VM Automation Script
-The script that enables automation integration to CCF-VM is found in [rc.py](https://github.com/rough007/CCF-VM/blob/automation/scripts/rc.py).  It needs to be placed in `/var/lib/automation/rc.py` OR `/var/lib/automation/rc_val.sh` executable by the `ottomate` user.
+The script that enables automation integration to CCF-VM is found in [rc.py](https://github.com/rough007/CCF-VM/blob/automation/scripts/rc.py).  It needs to be placed in `/var/lib/automation/rc.py` and executable by the `ottomate` user.
 
 ### Steps to follow
 ```
 wget -o /tmp/rc.py <link to rc.py>
+sudo mkdir -p /var/lib/automation/
 sudo mv /tmp/rc.py /var/lib/automation/rc.py
 sudo chown root:root /usr/local/bin/rc.py
 sudo chmod 755 /usr/local/bin/rc.py
 ```  
-
-OR
-```
-wget -o /tmp/rc_val.sh <link to rc_val.sh>
-sudo mkdir -p /var/lib/automation/
-sudo mv /tmp/rc_val.sh /var/lib/automation/rc_val.sh
-sudo chown root:root /var/lib/automation/rc_val.sh
-sudo chmod 755 /var/lib/automation/rc_val.sh
-```
-
 
 # Step Five: Restricting `sudo` commands
 This creates a new group using `visudo` for the `automationadmin` group (which only has `ottomate` as a user). These steps create a new sudo group that doesn't require a second password (since it uses RSA keypair and no password auth is allowed for this user) for specific commands that directly map to those commands allowed in the automation script `rc.py`. These commands are restricted to start/stop/restart specific services and restarting/stopping the server.
