@@ -76,12 +76,24 @@ This creates a new group using `visudo` for the `automationadmin` group (which o
 ```
 sudo viso # This bring up a text editor (defaults to nano in CCF-VM)
 ```    
-Add the following lines directly below: `# See sudoers(5) for more information on "#include" directives:`
-Save the file 
+Add the following lines directly below: `# See sudoers(5) for more information on "#include" directives:`  
+Save the changes and exit file 
 ```
 Cmnd_Alias MYAPP_CMNDS = /bin/systemctl restart timesketch, /bin/systemctl stop timesketch, /bin/systemctl restart elasticsearch, /bin/systemctl stop elasticsearch, /bin/systemctl restart logstash, /bin/systemctl stop logstash, /bin/systemctl restart kibana, /bin/systemctl stop kibana, /bin/systemctl restart celery, /bin/systemctl stop celery, /bin/systemctl restart cerebro, /bin/systemctl stop cerebro, /bin/systemctl restart redis, /bin/systemctl stop redis, /sbin/shutdown -r now, /sbin/shutdown -h now
 %automationadmin ALL=(ALL:ALL) NOPASSWD:MYAPP_CMNDS
 ```  
+
+It should look very similar to the following
+```
+# See sudoers(5) for more information on "#include" directives:
+Cmnd_Alias MYAPP_CMNDS = /bin/systemctl restart timesketch, /bin/systemctl stop timesketch, /bin/sy$
+%automationadmin ALL=(ALL:ALL) NOPASSWD:MYAPP_CMNDS
+
+
+#includedir /etc/sudoers.d
+```
+
+
 # Step Six: Confirming it's working
 [Automation: Verify Server Configuration](https://github.com/rough007/CCF-VM/wiki/Automation:-Verify-Server-Configuration)
 
