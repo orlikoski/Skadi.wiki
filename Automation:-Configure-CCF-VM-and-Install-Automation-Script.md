@@ -55,6 +55,15 @@ sudo chmod 755 /usr/local/bin/rc.py
 # Step Five: Restricting `sudo` commands
 This creates a new group using `visudo` for the `automationadmin` group (which only has `ottomate` as a user). These steps create a new sudo group that doesn't require a second password (since it uses RSA keypair and no password auth is allowed for this user) for specific commands that directly map to those commands allowed in the automation script `rc.py`. These commands are restricted to start/stop/restart specific services and restarting/stopping the server.
 
+**List of services `ottomate` can start/stop/restart**
+* elasticsearch
+* logstash
+* kibana
+* timesketch
+* cerebro
+* redis
+* celery
+
 ### Steps to follow
 ```
 sudo viso # This bring up a text editor (defaults to nano in CCF-VM)
