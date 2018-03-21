@@ -61,8 +61,8 @@ The script that enables automation integration to CCF-VM is found in [rc.py](htt
 wget -o /tmp/rc.py https://raw.githubusercontent.com/rough007/CCF-VM/automation/scripts/rc.py
 sudo mkdir -p /var/lib/automation/
 sudo mv /tmp/rc.py /var/lib/automation/rc.py
-sudo chown root:root /usr/local/bin/rc.py
-sudo chmod 755 /usr/local/bin/rc.py
+sudo chown root:root /var/lib/automation/rc.py
+sudo chmod 755 /var/lib/automation/rc.py
 ```  
 
 # Step Five: Restricting `sudo` commands
