@@ -4,9 +4,12 @@ Place the CCF-VM behind an authenticated reverse proxy with a custom domain name
 Use the [secure_network.sh](https://github.com/rough007/CCF-VM/blob/master/scripts/secure_network.sh) script to install and configure the required components.
 Commands to run
 ```
-wget -O /tmp/secure_networks.sh https://github.com/rough007/CCF-VM/blob/master/scripts/secure_network.sh # Download the script
-chmod +x /tmp/secure_networks.sh # Give it execute permissions
-/tmp/secure_networks.sh # Run the script and sudo privileges are required to install the components
+# Download the script
+wget -O /tmp/secure_networks.sh https://raw.githubusercontent.com/rough007/CCF-VM/master/scripts/secure_network.sh 
+# Give it execute permissions
+chmod +x /tmp/secure_networks.sh
+# Run the script and sudo privileges are required to install the components 
+/tmp/secure_networks.sh 
 ```
 
 
