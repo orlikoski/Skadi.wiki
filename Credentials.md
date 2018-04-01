@@ -1,7 +1,7 @@
 # [Static Image Installation](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)  
 ## Login Credentials:
 ### Operating System Credentials
-**All Versions that use username/password authentication**  
+**All Versions that have username/password authentication**  
 ```
 Username: cdqr  
 Password: Changemen0w!
