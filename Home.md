@@ -1,41 +1,55 @@
 ## Purpose
-The CCF-VM is a free, open source collection of tools that enables the collection, processing and advanced analysis of forensic artifacts and images.  It will operate on laptops, on-prem servers, the Cloud, and can be installed on top of hardened / gold disk images.  
+Skadi is a free, open source collection of tools that enables the collection, processing and advanced analysis of forensic artifacts and images. It scales to work effectively on laptops, desktops, servers, the cloud, and can be installed on top of hardened / gold disk images.
   
-It provides everyone the ability to collect data and convert the bits and bytes to words and numbers. All of this enables the ability to rapidly answer, "Have I been hacked? Do I need to call for help?"
+It provides everyone the ability to collect data and convert the bits and bytes to words and numbers. All of this enables the ability to rapidly hunt for host based evidence of a malicious activities.
 
-# What's New
-*  Google Cloud Platform (GCP) Support!!!!
-*  CyLR 1.4.0
-*  CDQR 4.1.1
-*  Plaso 20171231
-*  OS Updates
+_**Note: Skadi was formerly known as CCF-VM**_
+
+## Latest Releases!!  
+[Skadi Server 2018.1](https://drive.google.com/open?id=16DNRbr-uvwi9YrUeWT5HyyVd6O2eKMwe): Headless server ~2GB in size  
+[Skadi Desktop 2018.1](https://drive.google.com/open?id=1eq9ZVQAS8WUCNDMhQdjP9mFXdn75ekId): Provides GNOME Desktop environment: ~3GB in size 
+
+## Skadi Add-on Packs  
+Skadi add-on packs are installed on top of the base Skadi VM and provide extra functionality  
+*  [Skadi Pack 01: Automation](tbd)  
+*  [Skadi Pack 02: Secure Networking](tbd)  
+
+## Included Tools with both Desktop and Server
+The following tools are combined into one platform that all work together to provide the ability to collect data and convert the bits and bytes to words and numbers. It enables the ability to rapidly answer, "Have I been hacked? Do I need to call for help?
+
+ - Plaso  
+ - CDQR  
+ - CyLR  
+ - Docker  
+ - ElasticSearch, Logstash, Kibana (ELK)  
+ - Redis  
+ - Neo4j  
+ - Celery  
+ - Cerebro 
 
 # Common Questions
 ## What are the recommended system specs?
-*  [Recommend System Specs](https://github.com/rough007/CCF-VM/wiki/Recommended-System-Specifications)
-## How do I install CCF-VM?
-*  [OpenSSL Signed Installation](https://github.com/rough007/CCF-VM/wiki/Installation:-OpenSSL-Signed-Installation-Guide)
-*  [Static OVF Image](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)
-*  [Google Cloud Image](https://github.com/rough007/CCF-VM/wiki/Installation:-Static-OVF-and-GCP-images)
+*  [Recommend System Specs](https://github.com/orlikoski/skadi/wiki/Recommended-System-Specifications)
+## How do I get started using Skadi?
+*  [Skadi OVF](https://github.com/orlikoski/skadi/wiki/Installation:-Static-OVF-and-GCP-images)
+*  [OpenSSL Signed Installation](https://github.com/orlikoski/skadi/wiki/Installation:-OpenSSL-Signed-Installation-Guide)
 
-## How do I get started with GCP?
-*  [Start Using GCP Guide](https://github.com/rough007/CCF-VM/wiki/Start-Using-Google-Cloud-Project-(GCP))
+## How do I use Add-on Packs
+*  [Skadi Pack 01: Automation](tbd)  
+*  [Skadi Pack 02: Secure Networking](tbd) 
 
-## How do I setup secure networking?
-*  [Setup Secure Networking](https://github.com/rough007/CCF-VM/wiki/Setup-Secure-Networking)
-
-## How do I access the CCF-VM?
-*  [Finding the IP Address](https://github.com/rough007/CCF-VM/wiki/IP-Address)
-*  [Accessing Web Interfaces](https://github.com/rough007/CCF-VM/wiki/Accessing-Web-Interfaces)
+## How do I access the Skadi?
+*  [Finding the IP Address](https://github.com/orlikoski/skadi/wiki/IP-Address)
+*  [Accessing Web Interfaces](https://github.com/orlikoski/skadi/wiki/Accessing-Web-Interfaces)
 
 ## How do I Login?
-*  [Here are the credentials](https://github.com/rough007/CCF-VM/wiki/Credentials)
+*  [Here are the credentials](https://github.com/orlikoski/skadi/wiki/Credentials)
 
-## How do I use CCF-VM to collect, process and review data (turn bits and bytes into words and numbers)?
-*  [Tips for Collection, Processing and Analysis](https://github.com/rough007/CCF-VM/wiki/Analyzing-Data-in-Three-Easy-Steps)
+## How do I use Skadi to collect, process and review data (turn bits and bytes into words and numbers)?
+*  [Tips for Collection, Processing and Analysis](https://github.com/orlikoski/skadi/wiki/Analyzing-Data-in-Three-Easy-Steps)
 
 ## Are there any talks to listen to or slides to read about CCF-VM?
-*  [All talks and slides known of at this time](https://github.com/rough007/CCF-VM/wiki/Recorded-Talks-and-Slides-about-CCF-VM)
+*  [All talks and slides known of at this time](https://github.com/orlikoski/skadi/wiki/Recorded-Talks-and-Slides-about-CCF-VM)
 
-## Does it work with automation tools?
-*  [Coming Soon](https://github.com/rough007/CCF-VM/wiki/Automation-101:-Start-Here)
+## How do I get started with GCP?
+*  [Start Using GCP Guide](https://github.com/orlikoski/skadi/wiki/Start-Using-Google-Cloud-Project-(GCP))
