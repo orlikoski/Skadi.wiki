@@ -7,6 +7,11 @@ Skadi is a free, open source collection of tools that enables the collection, pr
   
 It provides everyone the ability to collect data and convert the bits and bytes to words and numbers. All of this enables the ability to rapidly hunt for host based evidence of a malicious activities.
   
+## Skadi Community
+There is a Slack community setup for developers and users of the Skadi ecosystem. It is a safe place to ask questions and share information.  
+  
+[Join the Skadi Community Slack](http://skadicommunity.herokuapp.com/)
+  
 ## Latest Releases!!  
 [Skadi Server 2018.1](https://drive.google.com/open?id=16DNRbr-uvwi9YrUeWT5HyyVd6O2eKMwe): Headless server ~2GB in size  
 [Skadi Desktop 2018.1](https://drive.google.com/open?id=1eq9ZVQAS8WUCNDMhQdjP9mFXdn75ekId): Provides Ubuntu's Default Desktop environment: ~3GB in size 
@@ -29,12 +34,7 @@ The following tools are combined into one platform that all work together to pro
  - Celery  
  - Cerebro 
 
-# Common Questions
-## Is there a place to ask questions and meet other Skadi users?
-There is a Slack community setup for developers and users of the Skadi system. It is a safe place to ask questions and share information.  
-  
-To join the Skadi Community Slack click [here](http://skadicommunity.herokuapp.com/)  
-  
+# Common Questions  
 ## What are the recommended system specs?
 *  [Recommend System Specs](https://github.com/orlikoski/skadi/wiki/Recommended-System-Specifications)
 ## How do I get started using Skadi?
