@@ -21,8 +21,8 @@
 ### No Reverse Proxy (Direct Access without security)
 **Note: This is not recommended for Cloud instances or anything that is accessed through the internet**
 *  Access Kibana instance: 
-    *  http://\<CCF-VM IP address or localhost\>:5601
+    *  http://\<Skadi IP address or localhost\>:5601
 *  Access TimeSketch instance: 
-    *  http://\<CCF-VM IP address or localhost\>:5000
+    *  http://\<Skadi IP address or localhost\>:5000
 *  Access Cerebro (ElasticSearch management instance): 
-    *  http://\<CCF-VM IP address or localhost\>:9000
+    *  http://\<Skadi IP address or localhost\>:9000
