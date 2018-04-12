@@ -31,6 +31,11 @@ The following tools are combined into one platform that all work together to pro
  - Cerebro 
 
 # Common Questions
+## Is there a place to ask questions and meet other Skadi users?
+There is a Slack community setup for developers and users of the Skadi system. It is a safe place to ask questions and share information.  
+  
+To request an invite click [here](http://skadicommunity.herokuapp.com/)  
+
 ## What are the recommended system specs?
 *  [Recommend System Specs](https://github.com/orlikoski/skadi/wiki/Recommended-System-Specifications)
 ## How do I get started using Skadi?
