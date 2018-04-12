@@ -1,8 +1,8 @@
 # Installing Skadi Pack: Automation
 ## Download and execute the installation script with the following commands
 ```
-wget -O /tmp/secure_network.sh https://github.com/orlikoski/Skadi/blob/master/scripts/secure_network.sh
-bash /tmp/secure_network.sh
+wget -O /tmp/automation.sh https://github.com/orlikoski/Skadi/blob/master/scripts/automation.sh
+bash /tmp/automation.sh
 ```
 
 ## This installation will do the following:
