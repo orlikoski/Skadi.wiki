@@ -42,10 +42,6 @@ To request an invite click [here](http://skadicommunity.herokuapp.com/)
 *  [Skadi OVF](https://github.com/orlikoski/skadi/wiki/Installation:-Static-OVF-and-GCP-images)
 *  [OpenSSL Signed Installation](https://github.com/orlikoski/skadi/wiki/Installation:-OpenSSL-Signed-Installation-Guide)
 
-## How do I use Add-on Packs
-*  [Skadi Pack 01: Automation](tbd)  
-*  [Skadi Pack 02: Secure Networking](tbd) 
-
 ## How do I access the Skadi?
 *  [Finding the IP Address](https://github.com/orlikoski/skadi/wiki/IP-Address)
 *  [Accessing Web Interfaces](https://github.com/orlikoski/skadi/wiki/Accessing-Web-Interfaces)
