@@ -15,14 +15,13 @@ This is a script that installs and configures, including the creation of systemd
 Installation instructions
 *  Start with Ubuntu 16.04 LTS or equivalent Debian based installation
 *  Log into system with an account that has sudo privledges (The name doesn't have be `cdqr` but it is nostalgic)
-* The [build.ccf.sh](https://github.com/rough007/CCF-VM/blob/master/scripts/buildccf.sh) script downloads the signed [buildccf.tgz](https://github.com/rough007/CCF-VM/blob/master/scripts/buildccf.tgz) file and verifies the signature using openssl. If anything interrupts the download or if the signature doesn't match then the installation exits with an error message.
+* The [build.ccf.sh](https://github.com/orlikoski/skadi/blob/master/scripts/buildskadi.sh) script downloads the signed [buildccf.tgz](https://github.com/orlikoski/skadi/blob/master/scripts/buildskadi.tgz) file and verifies the signature using openssl. If anything interrupts the download or if the signature doesn't match then the installation exits with an error message.
 *  Start the script from a terminal using the commands below
 
 
 ```
-wget -O /tmp/buildccf.sh https://raw.githubusercontent.com/rough007/CCF-VM/master/scripts/buildccf.sh
-chmod +x /tmp/buildccf.sh
-/tmp/buildccf.sh
+wget -O /tmp/buildccf.sh https://raw.githubusercontent.com/orlikoski/skadi/master/scripts/buildskadi.sh
+bash /tmp/buildskadi.sh
 ```
 
 *  This could take anywhere from 5 - 60+ minutes depending on the speed of the internet connection
@@ -52,8 +51,8 @@ Verifying versions of Plaso and CDQR
 plaso - log2timeline version 20180127
 CDQR Version: 4.1.3
 
-TimeSketch Initial User Information (reset with 'tsctl add_user -u cdqr -p <password>')
-Username: cdqr
+TimeSketch Initial User Information (reset with 'tsctl add_user -u skadi -p <password>')
+Username: skadi
 Password: <random 32 character string>
 ```
 
@@ -63,6 +62,6 @@ Complete the remaining simple steps:
 *  Run sample data through CDQR into the ElasticSearch database (sample Virtual Machines can be found at the [DFIR Training](https://www.dfir.training/tools/virtualization-and-forensics/virtual-machines-downloads) site or by using CyLR to collect from a sample host (much faster).
   *  Sample Command: `~/cdqr.py -p win <disk image or CyLR resulting .zip file> --es_kb testing`  
 *  The first time logged into Kibana it asks to create a default index.  Use `case_cdqr-*` for the index and ensure that the data is fully loaded from previous step
-*  In Kibana click Management -> Saved Objects -> Import and use the file that has all of the CCF-VM specific Dashboards/Visualizations/Searches [kibana_6.x.json](https://raw.githubusercontent.com/rough007/CCF-VM/master/objects/kibana_6.x.json)
+*  In Kibana click Management -> Saved Objects -> Import and use the file that has all of the CCF-VM specific Dashboards/Visualizations/Searches [kibana_6.x.json](https://raw.githubusercontent.com/orlikoski/skadi/master/objects/kibana_6.x.json)
 
 That's it. The setup is complete.
