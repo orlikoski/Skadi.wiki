@@ -4,13 +4,13 @@ The three steps are:
 3.	Start reviewing data from csv reports or from Kibana or TimeSketch Web UI's
 
 ## Collect information from host
-The CyLR tool can assist with collecting data from Windows hosts but any tool can be used to collect the forensic image or collect the artifacts.  SFTP can be used to transfer the files securely to the CCF-VM.
+The CyLR tool can assist with collecting data from Windows hosts but any tool can be used to collect the forensic image or collect the artifacts.  SFTP can be used to transfer the files securely to the Skadi.
 
 
 ## CyLR Collection Example
-To execute CyLR on the host to SFTP the data directly to the CCF-VM use the following command:  
+To execute CyLR on the host to SFTP the data directly to the Skadi use the following command:  
 ```
-CyLR.exe -u cdqr -p Changemen0w! -s <CCF-VM IP address> -m
+CyLR.exe -u skadi -p skadi -s <Skadi IP address> -m
 ```
 
 Sample output
@@ -41,11 +41,11 @@ Extraction complete. 0:00:11.8929015 elapsed
 ```
 
 NOTE:
-*  File is uploaded to the user, “cdqr”, home directory of the CCF-VM (/home/cdqr) 
+*  File is uploaded to the user `skadi` home directory of the Skadi (/home/skadi) 
  
 
 ## Process / parse collected data
-The CCF-FM has a customized version of CDQR (Linux 2.02 with Elasticsearch).  This write up makes the assumption that the source is either a .zip file with artifacts, a directory with artifacts in it, or a directory with forensic system image files in it (example collect.E01).   The CCF-VM uses the Cold Disk Quick Response (CDQR) tool to process individual artifacts or entire system images.
+This write up makes the assumption that the source is either a .zip file with artifacts, a directory with artifacts in it, or a directory with forensic system image files in it (example collect.E01). Skadi uses the Cold Disk Quick Response (CDQR) tool to process individual artifacts or entire system images.
 
 The best practice is to put all of the artifacts into one folder (or zip file).
  
