@@ -52,7 +52,7 @@ The following tools are combined into one platform that all work together to pro
 *  [Tips for Collection, Processing and Analysis](https://github.com/orlikoski/skadi/wiki/Analyzing-Data-in-Three-Easy-Steps)
 
 ## Are there any talks to listen to or slides to read about Skadi?
-*  All of the talks and videos about Skadi (formerly CCF-VM) are listed on the [main page](https://github.com/orlikoski/Skadi) under `Videos and Media`
+*  All of the talks and videos about Skadi (formerly CCF-VM) are listed on the [main page](https://www.skadivm.com) under `Videos and Media`
 
 ## How do I get started with GCP?
 *  [Start Using GCP Guide](https://github.com/orlikoski/skadi/wiki/Start-Using-Google-Cloud-Project-(GCP))
