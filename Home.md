@@ -1,4 +1,4 @@
-![](/objects/images/skadi_header.jpg?)   
+![](https://github.com/orlikoski/Skadi//objects/images/skadi_header.jpg)
 (pronounced “SKAHD-ee;”) is a giantess and goddess of hunting in Norse mythology  
 _**Note: Skadi was formerly known as CCF-VM**_  
   
