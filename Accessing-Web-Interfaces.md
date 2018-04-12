@@ -1,5 +1,13 @@
+# Skadi Desktop Instructions
+ - Log into Desktop of `Skadi Desktop` and open `Firefox`  
+ - Click on the respective bookmarks in the bookmark bar for  
+    - Kibana
+    - TimeSketch
+    - Cerebro
+
+# Skadi Server Instructions
 ### With Reverse Proxy (Secured with unique username and passwords)
-**Note: `your-domain.com` is the same as entered when [secure_network.sh](https://github.com/rough007/CCF-VM/blob/master/scripts/secure_network.sh) was run and "Secure" means that `sudo certbot --nginx` was run at the end to setup valid SSL certificates**
+**Note: `your-domain.com` is the same as entered when setting up [Secure Networking Pack](https://github.com/orlikoski/Skadi/wiki/Skadi-Pack-02:-Secure-Networking) was run and the  `Secure` tag is for those that were able to implement full TLS/SSL encryption**
 *  Access Kibana instance: 
     *  Secure  : `https://kibana.your-domain.com`
     *  Unsecure: `http://kibana.your-domain.com`
