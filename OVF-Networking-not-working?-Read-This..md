@@ -1,4 +1,4 @@
-Most of the time this is related to the network interface name changing during the deployment of the CCF-VM.
+Most of the time this is related to the network interface name changing during the deployment of the Skadi.
 
 Follow these steps to attempt to fix the issue:
 *  "ifconfig -a" to get interface name
