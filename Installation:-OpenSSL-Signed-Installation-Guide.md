@@ -64,8 +64,8 @@ To enable run the following commands
     sudo systemctl restart logstash  
     sudo systemctl enable logstash  
 
-TimeSketch Initial User Information (reset with 'tsctl add_user -u skadi -p <password>')
-Username: skadi
+TimeSketch Initial User Information (reset with 'tsctl add_user -u cdqr_<random chars> -p <password>')
+Username: cdqr_<random chars>
 Password: <random 32 character string>
 ```
 ## Setup Kibana
