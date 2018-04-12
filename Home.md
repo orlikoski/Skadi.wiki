@@ -52,8 +52,8 @@ To request an invite click [here](http://skadicommunity.herokuapp.com/)
 ## How do I use Skadi to collect, process and review data (turn bits and bytes into words and numbers)?
 *  [Tips for Collection, Processing and Analysis](https://github.com/orlikoski/skadi/wiki/Analyzing-Data-in-Three-Easy-Steps)
 
-## Are there any talks to listen to or slides to read about CCF-VM?
-*  [All talks and slides known of at this time](https://github.com/orlikoski/skadi/wiki/Recorded-Talks-and-Slides-about-CCF-VM)
+## Are there any talks to listen to or slides to read about Skadi?
+*  All of the talks and videos about Skadi (formerly CCF-VM) are listed on the [main page](https://github.com/orlikoski/Skadi) under `Videos and Media`
 
 ## How do I get started with GCP?
 *  [Start Using GCP Guide](https://github.com/orlikoski/skadi/wiki/Start-Using-Google-Cloud-Project-(GCP))
