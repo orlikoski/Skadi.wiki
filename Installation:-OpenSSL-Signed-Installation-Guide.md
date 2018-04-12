@@ -23,7 +23,7 @@ Installs and configures, including the creation of systemd services if not inclu
 
 This could take anywhere from 5 - 60+ minutes depending on the speed of the internet connection
 ```
-wget -O /tmp/buildccf.sh https://raw.githubusercontent.com/orlikoski/skadi/master/scripts/buildskadi.sh
+wget -O /tmp/buildskadi.sh https://raw.githubusercontent.com/orlikoski/skadi/master/scripts/buildskadi.sh
 bash /tmp/buildskadi.sh
 ```
   
