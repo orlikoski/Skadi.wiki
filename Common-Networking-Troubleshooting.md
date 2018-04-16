@@ -30,5 +30,5 @@ ifconfig -a # confirm there is now an IP address on the new interface (in this c
 ```  
 Here is an example of the `enp0s17` interface with an IP address assigned  
 ![](https://www.skadivm.com/objects/images/network02.JPG?)  
-You should now be able to open a local browser and connect to SSH, Kibana, and Cerebro via that address. If anything is not responding try rebooting the primary services:  
+You should now be able to open a local browser and connect to SSH, TimeSketch, Kibana, and Cerebro via that address. If anything is not responding try rebooting the primary services:  
 `sudo systemctl restart elasticsearch timesketch kibana cerebro`  
