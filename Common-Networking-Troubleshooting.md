@@ -12,12 +12,15 @@ Interface name was changed by virtualization technology on import of the OVF. Th
   
 Verify the network interface is set to to `NAT` or `Bridged` in the VM technology.  
 
-Perform the following commands and replace `$new_interface` with the interface name assigned by the VM technology.    
+Determine the name of the new interface name assigned by the VM technology by running the following command:      
 ```
 ifconfig -a # capture the name of the network interface to use  
 ```
 Here is an example with the new interface name circled in red (in this case it's `enp0s17`)  
 ![](https://www.skadivm.com/objects/images/network01.JPG?)  
+
+  
+Perform the following commands and replace `$new_interface` with the interface name assigned by the VM technology. This will replace the existing interface name that came with the OVF to the new name.  If there are any issues it's possible to manually update `/etc/network/interfaces` and replace the existing interface name (usually `ens33`) with the new interface name.  
 ```
 new_int="`insert the correct interface here`" # must keep the double quotes
 org_int=$(tail -3 /etc/network/interfaces /etc/network/interfaces |grep -v The |awk '{print $2}|sort|uniq)
