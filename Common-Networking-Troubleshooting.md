@@ -10,7 +10,7 @@ ElasticSearch failed to start due to network issue
 ### Possible Problem and Solution
 Interface name was changed by virtualization technology on import of the OVF. This is very common when using VirtualBox  
 
-To fix perform the following commands replace `$new_interface`:  
+To fix perform the following commands replace `$new_interface` with the interface name assigned by the VM technology.    
 Verify the network interface to `NAT` or `Bridged`  
 ```
 ifconfig -a # capture the name of the network interface to use  
