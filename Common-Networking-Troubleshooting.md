@@ -22,7 +22,7 @@ Here is an example with the new interface name circled in red (in this case it's
   
 Perform the following commands and ensure to take note of the interface name assigned by the VM technology to use in these commands. This will replace the existing interface name that came with the OVF to the new name.  If there are any issues it's possible to manually update `/etc/network/interfaces` and replace the existing interface name (usually `ens33`) with the new interface name.  
 ```
-new_int="`insert the correct interface here`" # must keep the double quotes
+new_int="insert the correct interface here" # must keep the double quotes
 org_int=$(tail -3 /etc/network/interfaces /etc/network/interfaces |grep -v The |awk '{print $2}|sort|uniq)
 sudo sed -i "s/$org_int/$new_int/g" /etc/network/interfaces
 sudo service networking restart
