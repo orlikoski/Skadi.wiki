@@ -12,7 +12,7 @@ Interface name was changed by virtualization technology on import of the OVF. Th
   
 Verify the network interface is set to to `NAT` or `Bridged` in the VM technology.  
 
-To fix perform the following commands replace `$new_interface` with the interface name assigned by the VM technology.    
+Perform the following commands and replace `$new_interface` with the interface name assigned by the VM technology.    
 ```
 ifconfig -a # capture the name of the network interface to use  
 ```
