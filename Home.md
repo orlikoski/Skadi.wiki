@@ -46,7 +46,7 @@ The following tools are combined into one platform that all work together to pro
 *  [Accessing Web Interfaces](https://github.com/orlikoski/skadi/wiki/Accessing-Web-Interfaces)
 
 ## Help! Networking isn't working. What do I do?
-*  [Common Networking Troubleshooting](https://github.com/orlikoski/skadi/wiki/Common Networking Troubleshooting)
+*  [Common Networking Troubleshooting](https://github.com/orlikoski/Skadi/wiki/Common-Networking-Troubleshooting)
 
 ## How do I Login?
 *  [Here are the credentials](https://github.com/orlikoski/skadi/wiki/Credentials)
