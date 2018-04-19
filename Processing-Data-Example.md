@@ -9,25 +9,25 @@ This is an example that requires a good amount of time to process an entire disk
 It is not meant to be a speed test or an accurate reflection of how long it takes to process a CyLR LR. To do that it is recommended to collect data with CyLR, transfer to the Skadi system, and process with CDQR using these commands as a guide.
 
 This example shows screenshots from a VM with 4 cores and 8 GB of RAM. Even though more cores and memory are better, the minimum requirements of 4 cores and 8 GB of RAM works fine.  
-**Warning: If there are too many CPU cores to the amount of available memory then the system will slow down significantly and/or crash** 
+**Warning: If there are too many CPU cores to the amount of available memory then the system will slow down significantly and/or crash**   
   
-This is a great way to see sample data with known attributes.  I recommend comparing what can be seen in Kibana vs. TimeSketch
+This is a great way to see sample data with known attributes.  I recommend comparing what can be seen in Kibana vs. TimeSketch  
 ![](https://www.skadivm.com/objects/images/data_proc/ts_kb_together.JPG?)  
   
-## Download the Disk Image  
+## Download the Disk Image or Pre-processed Plaso DB File  
 This example uses [https://www.cfreds.nist.gov/](https://www.cfreds.nist.gov/) sample data sets; specifically the [Data Leakage Case](https://www.cfreds.nist.gov/data_leakage_case/data-leakage-case.html). It is possible to use the `DD` or `E01` images but for this example the E01 version is used.  
   
 On the Skadi Desktop open a terminal window (alternatively open a ssh shell to the Skadi Server)
 ![](https://www.skadivm.com/objects/images/data_proc/terminal.JPG?)  
 
-Once the terminal window is open run the following commands to get the files to process from scratch 
-**Pro-tip: Use the up arrow to show the last wget command and change the number of the E01 to E02 (and so forth)**
+Once the terminal window is open run the following commands    
 ```
 mkdir /home/skadi/samples
 cd /home/skadi/samples
 ```
 
-If processing from scratch then download the E01 file with the following commands (~7.3GB download)
+If processing from scratch then download the E01 file with the following commands (~7.3GB download)  
+**Pro-tip: Use the up arrow to show the last wget command and change the number of the E01 to E02 (and so forth)**  
 ```
 wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E01
 wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E02
