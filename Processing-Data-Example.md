@@ -91,6 +91,8 @@ The `Results_ts` was added to provide an alternative destination for the results
 cdqr.py --plaso_db ~/samples/Results/cfreds_2015_data_leakage_pc.E01.plaso Results_ts --es_ts cfreds_sample_datt  
 ```
 ![](https://www.skadivm.com/objects/images/data_proc/cdqr_ts.JPG?)  
+  
+What it looks like while running  
 ![](https://www.skadivm.com/objects/images/data_proc/cdqr_ts_running.JPG?)  
   
 ## View Results in Kibana
