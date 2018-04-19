@@ -34,7 +34,7 @@ wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_le
 wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E03
 wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E04
 ```
-![](https://www.skadivm.com/objects/images/data_proc/terminal.JPG?)  
+![](https://www.skadivm.com/objects/images/data_proc/commands.JPG?)  
   
 ### Re-using Plaso DB files (don't reparse artifacts)
 The `--plaso_db` flag tells CDQR that the artifacts were processed and to read the data from the `cfreds_2015_data_leakage_pc.plaso` file.  
