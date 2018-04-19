@@ -106,8 +106,9 @@ In this example the Skadi IP address is: `10.1.0.44` so enter `http://10.1.0.44:
   
 ### Set the Time Range and Explore Kibana Dashboards
 Then open up the Kibana Dashboard page, click on one, and set the time to "500 years ago".  
-Explore the multiple dashboards and what they have to offer  
 ![](https://www.skadivm.com/objects/images/data_proc/kib_time.JPG?)  
+  
+Explore the multiple dashboards and what they have to offer  
 ![](https://www.skadivm.com/objects/images/data_proc/kib_dash.JPG?)  
 
   
