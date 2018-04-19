@@ -27,7 +27,7 @@ mkdir /home/skadi/samples
 cd /home/skadi/samples
 ```
 
-If processing from scratch then download the E01 file with the following commands
+If processing from scratch then download the E01 file with the following commands (~7.3GB download)
 ```
 wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E01
 wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E02
@@ -39,7 +39,7 @@ wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_le
 ### Re-using Plaso DB files (don't reparse artifacts)
 The `--plaso_db` flag tells CDQR that the artifacts were processed and to read the data from the `cfreds_2015_data_leakage_pc.plaso` file.  
   
-In order to speed things up, there is a `cfreds_2015_data_leakage_pc.plaso` file that works with `Plaso version 20180127`
+In order to speed things up, CDQR on Skadi was used to create a `cfreds_2015_data_leakage_pc.plaso` (~3GB download) file that works with `Plaso version 20180127`
 and can be downloaded from here: [cfreds_2015_data_leakage_pc.plaso](https://drive.google.com/file/d/1zRDXoq4lCmY8pMxuuS_YpjetUGF8NAfq/view?usp=sharing).  
   
 ### Skadi Desktop  
