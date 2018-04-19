@@ -28,7 +28,16 @@ wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_le
 wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_leakage_pc.E04
 ```
 ![](https://www.skadivm.com/objects/images/data_proc/terminal.JPG?)  
+    
+## Monitoring Progress and System Resources
+To monitor the the progress open another terminal window. Alternatively [screen](https://www.tecmint.com/screen-command-examples-to-manage-linux-terminals/) is installed in Skadi (both version) to run the processing in one screen while monitoring progress in another.  
   
+The command to run to start monitoring is:  
+```
+htop
+```  
+To quit press F10, left click on the `Quit`, or press CTRL+C  
+![](https://www.skadivm.com/objects/images/data_proc/cdqr_running.JPG?)    
   
 ## Process Data with CDQR
 This command parses all the data files (it knows to process the other files in that image based on the E01 format) with the CDQR Windows options for Plaso parsers. This is the default option with CDQR but there are `datt`, `lin`, `mac` options as well. These can be chosen using the `-p` flag for CDQR.  
@@ -55,8 +64,7 @@ cdqr.py --plaso_db ~/samples/Results/cfreds_2015_data_leakage_pc.plaso Results_t
 ```
 ![](https://www.skadivm.com/objects/images/data_proc/cdqr_ts.JPG?)
   
-To monitor the the progress open another terminal window ([screen](https://www.tecmint.com/screen-command-examples-to-manage-linux-terminals/) is installed in Skadi and is a good option when using the Skadi Server) to run `htop`
-![](https://www.skadivm.com/objects/images/data_proc/cdqr_running.JPG?)  
+
 
 
 
