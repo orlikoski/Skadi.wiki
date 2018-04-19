@@ -68,14 +68,19 @@ cdqr.py --plaso_db ~/samples/Results/cfreds_2015_data_leakage_pc.plaso Results_t
 ## View Results in Kibana
 ### Skadi Desktop
 Open Firefox and click on the `Kibana` Shortcut
-![](https://www.skadivm.com/objects/images/data_proc/firefox_shortcut.JPG?)
+![](https://www.skadivm.com/objects/images/desk_short.jpg?)
 
 ### Skadi Server
 Open a browser on the host machine and navigate to: `http://<Skadi Server IP Address>:5601`  
-In this example the Skadi IP address is: `10.1.0.344`
-[Finding the Skadi IP Address](https://github.com/orlikoski/skadi/wiki/IP-Address)
-
-
-Then open up the Kibana page, set the time to "500 years ago" and look at the results in the multiple dashboards OR add the timelines to a new timesketch.
-
+In this example the Skadi IP address is: `10.1.0.34`  
+[Finding the Skadi IP Address](https://github.com/orlikoski/skadi/wiki/IP-Address)  
+![](https://www.skadivm.com/objects/images/data_proc/server_kb.JPG?) 
+  
+## Set the Time Range and Explore
+Then open up the Kibana Dashboard page, click on one, and set the time to "500 years ago".  
+Explore the multiple dashboards and what they have to offer  
+![](https://www.skadivm.com/objects/images/data_proc/kib_dash01.JPG?)  
+![](https://www.skadivm.com/objects/images/data_proc/kib_dash01.JPG?)  
+  
+ 
 This is a great way to see sample data with known attributes.  I recommend comparing what can be seen in Kibana vs. TimeSketch
