@@ -40,7 +40,8 @@ wget https://www.cfreds.nist.gov/data_leakage_case/images/pc/cfreds_2015_data_le
 The `--plaso_db` flag tells CDQR that the artifacts were processed and to read the data from the `cfreds_2015_data_leakage_pc.plaso` file.  
   
 In order to speed things up, CDQR on Skadi was used to create a `cfreds_2015_data_leakage_pc.plaso` (~3GB download) file that works with `Plaso version 20180127`
-and can be downloaded from here: [cfreds_2015_data_leakage_pc.plaso](https://drive.google.com/file/d/1zRDXoq4lCmY8pMxuuS_YpjetUGF8NAfq/view?usp=sharing).  
+and can be downloaded from here: [cfreds_2015_data_leakage_pc.plaso](https://drive.google.com/file/d/1zRDXoq4lCmY8pMxuuS_YpjetUGF8NAfq/view?usp=sharing).    
+![](https://www.skadivm.com/objects/images/data_proc/cfreds_plaso.JPG?)  
   
 ### Skadi Desktop  
 Use a browser to download file from inside Skadi Desktop and save to `/home/skadi/samples/Results/cfreds_2015_data_leakage_pc.plaso`.  
