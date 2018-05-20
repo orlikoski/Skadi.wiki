@@ -16,7 +16,7 @@
     *  http://\<Skadi IP address or localhost\>:9000
 
 ### Base OVF with [Skadi Pack 02: Secure Networking](https://github.com/orlikoski/Skadi/wiki/Skadi-Pack-02:-Secure-Networking) (Secured with unique username and passwords)
-**Note: `your-domain.com` is the same as entered when setting up [Secure Networking Pack](https://github.com/orlikoski/Skadi/wiki/Skadi-Pack-02:-Secure-Networking) was run and the  `Secure` tag is for those that were able to implement full TLS/SSL encryption**
+**Note: `your-domain.com` is the same as entered when setting up [Secure Networking Pack](https://github.com/orlikoski/Skadi/wiki/Skadi-Pack-02:-Secure-Networking) was run. If no domain was selected, use the IP address to the Skadi server. The `Secure` tag is for those that were able to implement full TLS/SSL encryption**
 *  Access TimeSketch instance: 
     *  Secure  : `https://<your-domain.com or IP address>\`
     *  Unsecure: `http://<your-domain.com or IP address>\`
