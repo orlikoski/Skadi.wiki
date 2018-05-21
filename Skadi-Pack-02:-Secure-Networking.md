@@ -10,26 +10,26 @@ bash /tmp/secure_network.sh
 ## This installation will do the following:
   - Disable IPv6
   - Install and configure Nginx reverse proxy for TimeSketch, Kibana, and Cerebro websites
+  - Add Gunicorn support for TimeSketch to make it more stable
+  - Create links to Kibana and Cerebro sites from the TimeSketch site
   - Install and configure all prerequisits to install valid TLS/SSL certificates from Letsencrypt
   - Provide single command required to enable TLS/SSL encryption on all three websites
 
 ## Choose a Domain
-A domain name needs to provided and the Kibana, Cerebro, and TimeSketch websites will be setup as sub-domains
-_**For testing it is possible to use the 'xip.io' domain.**_ Read more about it at [http://xip.io/](http://xip.io/)
+In order to continue a hostname or IP address needs to provided and the Kibana, Cerebro, and TimeSketch websites will be setup as sub-domains.  
+_**This can be left blank for local use**_
 
 Example Domain: `mydomain.com`  
 Results in the following:
 ```
-    kibana.mydomain.com
-    cerebro.mydomain.com
-    timesketch.mydomain.com
+    mydomain.com
+    mydomain.com/kibana
+    mydomain.com/cerebro
 ```
 
-The details can be changed in the respective files:
+The details can be changed in the respective file:
 ```
-    /etc/nginx/sites-available/kibana
-    /etc/nginx/sites-available/cerebro
-    /etc/nginx/sites-available/timesketch
+    /etc/nginx/sites-available/default
 ```
 
 All usernames and passwords are made dynamically at run time
@@ -38,20 +38,21 @@ These are displayed at the end of the script (record them for use)
 # Post Installation
 ## Example output
 ```
-Nginx reverse proxy setup is complete with the following:
-Domain: `mydomain.com`
 The following are now being reverse proxied with authentication at:
-   - http://kibana.mydomain.com
-       - Username: <made dynamically  at run-time>
-       - Password: <made dynamically  at run-time>
 
-   - http://cerebro.mydomain.com
-       - Username: <made dynamically  at run-time>
-       - Password: <made dynamically  at run-time>
+Domain: `mydomain.com`
+  TimeSketch:
+   - 'http://<exampledomain.com or IP address>'
 
-   - http://timesketch.mydomain.com
-       - Username: <made dynamically  at run-time>
-       - Password: <made dynamically  at run-time>
+  Kibana:
+   - 'http://<exampledomain.com or IP address>/kibana'
+     - Username: <made dynamically  at run-time>
+     - Password: <made dynamically  at run-time>
+
+  Cerebro
+   - 'http://<exampledomain.com or IP address>/cerebro'
+     - Username: <made dynamically  at run-time>
+     - Password: <made dynamically  at run-time>
 ```  
 
 ## Encryption
