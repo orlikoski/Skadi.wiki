@@ -35,7 +35,7 @@ plaso - log2timeline version 20180127
 CDQR Version: 4.1.5
 CyLR Version 1.4.0.0
 Docker version 18.03.0-ce, build 0520e24
-ELK Version: "6.2.3"
+ELK Version: "5.6.1"
 Redis server v=4.0.9 sha=00000000:0 malloc=jemalloc-4.0.3 bits=64 build=3bcf075214098f11
 neo4j 3.3.4
 Celery version: 4.1.0 (latentcall)
