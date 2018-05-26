@@ -8,16 +8,11 @@ bash /tmp/secure_network.sh
 ```
 
 ## This installation will do the following:
-  - Disable IPv6
-  - Install and configure Nginx reverse proxy for TimeSketch, Kibana, and Cerebro websites
-  - Add Gunicorn support for TimeSketch to make it more stable
-  - Create links to Kibana and Cerebro sites from the TimeSketch site
   - Install and configure all prerequisits to install valid TLS/SSL certificates from Letsencrypt
   - Provide single command required to enable TLS/SSL encryption on all three websites
 
 ## Choose a Domain
-In order to continue a hostname or IP address needs to provided and the Kibana, Cerebro, and TimeSketch websites will be setup as sub-domains.  
-_**This can be left blank for local use**_
+In order to continue a hostname or IP address needs to provided and the Kibana, Cerebro, and TimeSketch websites will be setup as child pages.  
 
 Example Domain: `mydomain.com`  
 Results in the following:
@@ -32,7 +27,7 @@ The details can be changed in the respective file:
     /etc/nginx/sites-available/default
 ```
 
-All usernames and passwords are made dynamically at run time
+All usernames and passwords are changed to be made dynamically at run time
 These are displayed at the end of the script (record them for use)
 
 # Post Installation
