@@ -11,7 +11,7 @@ bash /tmp/secure_network.sh
   - Set an official server name in the reverse proxy configuration
   - Change the default passwords for TimeSketch, Kibana and Cerebro (created dynamically at run time)
   - Install and configure all prerequisits to install valid TLS/SSL certificates from Letsencrypt
-  - Provide single command required to enable TLS/SSL encryption on all three websites
+  - Provide single command required to enable TLS/SSL encryption
 
 ## Choose a Hostname or IP address
 In order to continue a hostname or IP address needs to provided and the Kibana, Cerebro, and TimeSketch websites will be setup as child pages.  
