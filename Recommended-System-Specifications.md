@@ -1,4 +1,4 @@
-Starting with Skadi 2018.2 the Desktop and Server versions have different requirements. The Desktop version requires more CPU and RAM due to the additional resources required to run all of the server components plus an entire desktop environment simultaneously.
+Starting with Skadi 2018.2 the Desktop and Server versions have different minimum requirements. The Desktop version requires more CPU and RAM due to the additional resources required to run all of the server components plus an entire desktop environment simultaneously.
 
 # Skadi Server
 ## Minimum Requirements 
