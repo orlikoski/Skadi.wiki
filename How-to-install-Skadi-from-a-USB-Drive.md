@@ -1,9 +1,7 @@
 *Written by: Filip Vlasic [@s4vgR](https://twitter.com/s4vgR)*
 
 # About Skadi
-
 Couple a weeks ago I learned about [Skadi]([https://github.com/orlikoski/Skadi](https://github.com/orlikoski/Skadi)) developed by Alan Orlikoski [@AlanOrlikoski](https://twitter.com/AlanOrlikoski). Skadi is a free, open source Ubuntu based VM that enables the collection, processing and advanced analysis of forensic artifacts and images. It contains the following great tools:
-
 - Plaso
 - CDQR
 - CyLR
@@ -15,11 +13,9 @@ Couple a weeks ago I learned about [Skadi]([https://github.com/orlikoski/Skadi](
 - Cerebro
 
 # The issue
-
 Skadi is available as a VMDK machine and there is also an option to install it on an existing Debian based server. I wanted to install it on a physical server but it wasn’t possible since Debian-based repositories are blocked in my company by security. So, the only option was to build a bootable USB stick.
 
 # Creating a bootable Skadi USB/ISO
-
 ## First try
 
 First, I tried to make an bootable ISO image using this tutorial:
@@ -31,7 +27,6 @@ But I was unsuccessful because of several problems. Tklpatch package is no longe
 Reading the comments part of the tutorial it’s actually obvious that the process is outdated but as I’m an optimistic person and gave it a try.
 
 ## 22nd try
-
 Then a simple idea came into my mind: “Wait a moment…This is Ubuntu. There must be some tool to make a bootable image. And I found one – Systemback. It is an open source, system backup and restore application but has also the functionality I needed – creating bootable disks/images.
 
 This is a tutorial how to use it:
@@ -41,3 +36,8 @@ This is a tutorial how to use it:
 Unfortunately, I wanted to make an image of Skadi Server version, but because the Systemback feature I needed is only available in its GUI version, I had to use Skadi Desktop.
 
 I would also like to invite everybody interested to join [Join the Skadi Community Slack](http://skadicommunity.herokuapp.com/)
+
+# Download
+[Download ISO Image](https://drive.google.com/fillitin)
+
+
