@@ -41,3 +41,5 @@ I would also like to invite everybody interested to join [Join the Skadi Communi
 [Download ISO Image](https://drive.google.com/fillitin)
 
 
+# ISO to USB Program
+There are many programs to do this and one of them is [Rufus](https://rufus.akeo.ie/)
