@@ -13,17 +13,19 @@ There is a Slack community setup for developers and users of the Skadi ecosystem
 [Join the Skadi Community Slack](http://skadicommunity.herokuapp.com/)
   
 ## Latest Releases!!
-[Skadi Server 2018.2](https://drive.google.com/open?id=1hLkFoHIcb9C39aQsGN4i235GZnTHmxm9): Headless server ~2GB in size  
-[Skadi Desktop 2018.2](https://drive.google.com/open?id=1iIf-bGBwu0xZoZMTOQma8RIppsjMf6iu): Server plus Ubuntu's Default Desktop ~3GB in size  
-  
-[Latest Release Notes](https://github.com/orlikoski/Skadi/releases/tag/2018.2)  
+[Skadi Server 2018.3](https://drive.google.com/open?id=160zmZzR2ULwz3SxLa2d4yZYiSHywuzq_): Headless server ~2GB in size  
+[Skadi Desktop 2018.3](https://drive.google.com/open?id=1x1M1-3ShYaKgHnRAbGIJ1CFs010nJ5zB): Server plus Ubuntu 16.04 Default Desktop ~3GB in size  
+
+[Latest Release Notes](https://github.com/orlikoski/Skadi/releases/tag/2018.3)  
 
 ### Previous Versions
-Skadi Server  
+Skadi Server
+[Skadi Server 2018.2](https://drive.google.com/open?id=1hLkFoHIcb9C39aQsGN4i235GZnTHmxm9)  
 [Skadi Server 2018.1](https://drive.google.com/open?id=16DNRbr-uvwi9YrUeWT5HyyVd6O2eKMwe)  
 
 Skadi Desktop  
 [Skadi Desktop 2018.1](https://drive.google.com/open?id=1eq9ZVQAS8WUCNDMhQdjP9mFXdn75ekId)  
+[Skadi Desktop 2018.2](https://drive.google.com/open?id=1iIf-bGBwu0xZoZMTOQma8RIppsjMf6iu)    
 
 ## Skadi Add-on Packs  
 Skadi add-on packs are installed on top of the base Skadi VM to provide extra functionality  
