@@ -59,4 +59,4 @@ I would also like to invite everybody interested to join [Join the Skadi Communi
 
 
 # ISO to USB Program
-There are many programs to do this and one of them is [Rufus](https://rufus.akeo.ie/)
+There are many programs to transfer the ISO to make a bootable USB drive. Here is a link to one of them [Rufus](https://rufus.akeo.ie/)
