@@ -35,6 +35,23 @@ This is a tutorial how to use it:
 
 Unfortunately, I wanted to make an image of Skadi Server version, but because the Systemback feature I needed is only available in its GUI version, I had to use Skadi Desktop.
 
+## Some install tips
+
+
+After creating a bootable USB stick, proceed to install Skadi on a physical server. Installation is a typical Ubuntu one:
+
+![](https://www.skadivm.com/objects/images/usbinstall/install1.jpg?)  
+
+Create a new user.
+
+![](https://www.skadivm.com/objects/images/usbinstall/install2.jpg?)  
+
+Here it is recommended to define two partitions. One smaller for the system, other one for logs and images (aka evidence). In this example there are two partitions with equal size:
+
+![](https://www.skadivm.com/objects/images/usbinstall/install4.jpg?)   
+
+It is also important to check the checkbox "Transfer user configuration files".
+
 I would also like to invite everybody interested to join [Join the Skadi Community Slack](http://skadicommunity.herokuapp.com/)
 
 # Download
