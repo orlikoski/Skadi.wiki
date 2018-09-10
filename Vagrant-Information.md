@@ -13,7 +13,7 @@ curl -o ~/skadi_vagrant/Vagrantfile https://raw.githubusercontent.com/orlikoski/
 
 ## Start the Vagrant version of Skadi
   * All of the configurations for a default run are included in the example
-  * The only exposed ports are 22 and 80 (there is a warning for redirecting a port below 80 so let me know if it does cause issues)
+  * The only exposed ports are 22 and 80 (there is a warning for redirecting a port below 1024 but it worked on a Windows 10 host) (let me know if it does cause issues on other OS)
   * Run the following command to start
   ```
 cd ~/skadi_vagrant # ensure in the working directory
