@@ -22,5 +22,5 @@ vagrant up # starts the VM
   ```
 
 # Accessing the Web UI's
-  * The default configuration provided redirects port 80 of the VM to port 80 of the host machine (this is configurable via the Vagrantfile)
+  * The default configuration provided redirects port 80 of the VM to port 80 of the host machine (this is configurable via the Vagrantfile but not work if not port 80 due to how nginx is configured)
   * Open a web browser on the host machine and go to [http:localhost](http:localhost)
