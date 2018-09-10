@@ -1,7 +1,7 @@
 # Example for VirtualBox deployment of Skadi using Vagrant
 ## Get Started
-  * Install Vagrant on the host machine
-  * Install VirtualBox on the host machine
+  * Install Vagrant on the host machine [Download Link](https://www.vagrantup.com/downloads.html)
+  * Install VirtualBox on the host machine [Download Link](https://www.virtualbox.org/wiki/Downloads)
 
 ## Configure the Installation
   * Download the [Vagrant](https://github.com/orlikoski/Skadi/tree/master/Vagrant) file and place into a new directory
