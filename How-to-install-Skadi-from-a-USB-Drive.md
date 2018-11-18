@@ -55,7 +55,7 @@ It is also important to check the checkbox "Transfer user configuration files".
 I would also like to invite everybody interested to join [Join the Skadi Community Slack](http://skadicommunity.herokuapp.com/)
 
 # Download
-[Download ISO Image](https://drive.google.com/open?id=1SM-_Z4F-fnctERycEI0R6Hk-F8M7_WZ0)
+[Download ISO Image](https://github.com/orlikoski/Skadi/releases/latest)
 
 
 # ISO to USB Program
