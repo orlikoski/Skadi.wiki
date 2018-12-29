@@ -1,21 +1,13 @@
-Starting with Skadi 2018.2 the Desktop and Server versions have different minimum requirements. The Desktop version requires more CPU and RAM due to the additional resources required to run all of the server components plus an entire desktop environment simultaneously.
+The Desktop and Server versions have different minimum / recommended system requirements. The Desktop version requires more CPU and RAM due to the additional resources required to run all of the server components plus an entire desktop environment simultaneously.
 
 # Skadi Server
-## Minimum Requirements 
-  * CPU: 4 threads/cores
-  * Memory: 8GB
-  * Disk Size: 100GB+
-## Recommended Requirements 
-  * CPU: 8 threads/cores
-  * Memory: 16GB
-  * Disk Size: 100GB+
+## Minimum / Recommended Requirements 
+  * CPU: 4 / 8 threads/cores
+  * Memory: 8 GB / 16 GB
+  * Disk Size: 50 GB / 100 GB
 
 # Skadi Desktop
-## Minimum Requirements 
-  * CPU: 6 threads/cores
-  * Memory: 12GB
-  * Disk Size: 100GB+
-## Recommended Requirements 
-  * CPU: 8 threads/cores
-  * Memory: 16GB
-  * Disk Size: 100GB+
+## Minimum / Recommended Requirements 
+  * CPU: 6 / 12 threads/cores
+  * Memory: 12 GB / 20 GB
+  * Disk Size: 55 GB / 200 GB
