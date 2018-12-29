@@ -3,7 +3,7 @@ This type of installation is for users with some experience with linux administr
 
 ## Installation instructions
 *  Start with Ubuntu 16.04 LTS base image
-*  Log into system with an account that has sudo privledges (The name doesn't have be `skadi` but it is nostalgic)
+*  Log into system with an account that has sudo privledges
 * The [buildskadi.sh](https://github.com/orlikoski/skadi/blob/master/scripts/buildskadi.sh) script downloads the signed [buildskadi.tgz](https://github.com/orlikoski/skadi/blob/master/scripts/buildskadi.tgz) file and verifies the signature using openssl. If anything interrupts the download or if the signature doesn't match then the installation exits with an error message.
 *  Start the script from a terminal using the commands below
 
