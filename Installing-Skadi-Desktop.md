@@ -11,14 +11,9 @@ The following are the minimum / recommended configurations to run Skadi Desktop
 
 Execute the following commands
 ```
-# Make Skadi background the default background
-sudo cp /tmp/SkadiBackground.jpg /usr/share/backgrounds/SkadiBackground.jpg; \
-sudo chmod 644 /usr/share/backgrounds/SkadiBackground.jpg; \
-sudo ln -fs /usr/share/backgrounds/SkadiBackground.jpg /usr/share/backgrounds/DefaultBackground.jpg
+# Download installation script from Skadi GitHub Repo
+curl -oL https://raw.githubusercontent.com/orlikoski/Skadi/skadi_2019/scripts/installdesktop.sh
 
-# Add Skadi default bookmarks to Desktop
-sudo mkdir -p /home/skadi/.mozilla/firefox/eozwibc3.default/
-sudo chown -R skadi:skadi /home/skadi/.mozilla
-sudo cp /tmp/places.sqlite /home/skadi/.mozilla/firefox/eozwibc3.default/places.sqlite
-sudo chmod 644 /home/skadi/.mozilla/firefox/eozwibc3.default/places.sqlite
+# Execute Script
+sudo bash ./installdesktop.sh
 ```
