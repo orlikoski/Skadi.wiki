@@ -14,11 +14,33 @@ sudo bash /tmp/buildskadi.sh
 ```
   
 # Post Installation
-The final completion will look something like this (version numbers may change over time):
+The final completion will look something like the following. Make sure to note the usernames and passwords as they will be needed to access the tools:
 ```
-TimeSketch Initial User Information (reset with 'tsctl add_user -u cdqr_<random chars> -p <password>')
-Username: cdqr_<random chars>
-Password: <random 32 character string>
+Skadi Setup is Complete
+
+The Nginx reverse proxy setup and can be accessed at http://<IP Address> or http://localhost if installed locally:
+The following are the credentials needed to access this build: 
+
+OS Account:
+   - Username: skadi_<random chars>
+   - Password: <random chars>
+
+Proxy Account:
+   - Username: skadi_<random chars>
+   - Password: <random chars>
+
+TimeSketch Account:
+   - Username: skadi_<random chars>
+   - Password: <random chars>
+
+Grafana Account
+   - Username: skadi_<random chars>
+   - Password: <random chars>
+
+
+The following files have credentials used in the build process stored in them:
+  - /opt/Skadi/Docker/.env
+  - /opt/Skadi/Docker/skadi_dockprom/.env
 ```
 ## Setup Kibana
 Not 100% complete, but very close. The reason this is for advanced users is that the remaining items require loading sample data into the ElasticSearch in order to create the default index in Kibana as well as load the pre-made Dashboards, Visualizations, and Searches into Kibana (requires the correct indexes to work).
