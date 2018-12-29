@@ -11,12 +11,11 @@ The following are the minimum / recommended configurations to run Skadi Desktop
 
 Execute the following commands
 ```
-# Download installation script from Skadi GitHub Repo
-curl -oL https://raw.githubusercontent.com/orlikoski/Skadi/skadi_2019/scripts/installdesktop.sh
-
-# Execute Script
-sudo bash ./installdesktop.sh
+# Install Ubuntu Desktop
+sudo apt-get install ubuntu-desktop -y -q
 
 # Reboot the server
 sudo shutdown -r now
 ```
+
+After reboot the default Ubuntu Desktop should be there and log in with the `skadi` user and `skadi` password
