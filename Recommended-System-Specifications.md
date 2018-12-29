@@ -4,7 +4,7 @@ The Desktop and Server versions have different minimum / recommended system requ
 ## Minimum / Recommended Requirements 
   * CPU: 4 / 8 threads/cores
   * Memory: 8 GB / 16 GB
-  * Disk Size: 50 GB / 100 GB
+  * Disk Size: 50 GB / 200 GB
 
 # Skadi Desktop
 ## Minimum / Recommended Requirements 
