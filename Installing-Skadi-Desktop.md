@@ -1,4 +1,3 @@
-# Summary
 These instructions are for the installation of the Ubuntu desktop environment on top of a Skadi Server installation
 
 # System Requirements
