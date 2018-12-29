@@ -23,4 +23,4 @@ After reboot the default Ubuntu Desktop should be there and log in with the `ska
 # Adding Skadi Desktop Background
 Download the Skadi Desktop background [here](https://github.com/orlikoski/Skadi/blob/skadi_2019/objects/images/Background.jpg)
 
-![](/objects/images/Background.jpg?)
+![](https://skadivm.com/objects/images/Background.jpg?)
