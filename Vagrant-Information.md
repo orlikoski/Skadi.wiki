@@ -1,14 +1,23 @@
 # Example for VirtualBox deployment of Skadi using Vagrant
 ## Get Started
-  * Install VirtualBox on the host machine [Download Link](https://www.virtualbox.org/wiki/Downloads)
+  * Install either VMWare or VirtualBox on the host machine 
+    * [VirtualBox Download Link](https://www.virtualbox.org/wiki/Downloads)
   * Install Vagrant on the host machine [Download Link](https://www.vagrantup.com/downloads.html)
 
 ## Configure the Installation (Server is shown but same steps apply for Desktop version)
-  * Download the [Skadi Server Vagrant](https://github.com/orlikoski/Skadi/tree/master/Vagrant/skadi_server) file and place into a new directory
+  * Download the Skadi Server Vagrant file and place into a new directory. There is a different file for VMWare vs VirtualBox
+### VirtualBox Example
   ```
 mkdir ~/skadi_server_vagrant # make a working directory
 cd ~/skadi_server_vagrant # move to that working directory
 curl -o ~/skadi_server_vagrant/Vagrantfile https://raw.githubusercontent.com/orlikoski/Skadi/master/Vagrant/skadi_server/virtualbox/Vagrantfile
+  ```
+
+### VMWare Example
+  ```
+mkdir ~/skadi_server_vagrant # make a working directory
+cd ~/skadi_server_vagrant # move to that working directory
+curl -o ~/skadi_server_vagrant/Vagrantfile https://raw.githubusercontent.com/orlikoski/Skadi/master/Vagrant/skadi_server/vmware/Vagrantfile
   ```
 
 ## Start the Vagrant version of Skadi
@@ -17,7 +26,6 @@ curl -o ~/skadi_server_vagrant/Vagrantfile https://raw.githubusercontent.com/orl
   * Run the following command to start
   ```
 cd ~/skadi_server_vagrant # ensure in the working directory
-vagrant init # sets the initial configurations for Vagrant if not already done
 vagrant up # starts the VM
   ```
 
