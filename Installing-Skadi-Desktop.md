@@ -16,4 +16,7 @@ curl -oL https://raw.githubusercontent.com/orlikoski/Skadi/skadi_2019/scripts/in
 
 # Execute Script
 sudo bash ./installdesktop.sh
+
+# Reboot the server
+sudo shutdown -r now
 ```
