@@ -31,4 +31,4 @@ vagrant up # starts the VM
 
 # Accessing the Web UI's
   * The default configuration provided redirects port 80 of the VM to port 80 of the host machine (this is configurable via the Vagrantfile but not work if not port 80 due to how nginx is configured)
-  * For Skadi Server open a web browser on the host machine and go to [http:localhost](http:localhost) and Skadi Desktop will open the VM to login with the skadi user
+  * For Skadi Server open a web browser on the host machine and go to [http://localhost](http://localhost) and Skadi Desktop will open the VM to login with the skadi user
