@@ -1,28 +1,11 @@
-# Skadi Desktop Instructions
- - Log into Desktop of `Skadi Desktop` and open `Firefox`  
- - Click on the respective bookmarks in the bookmark bar for  
-    - Kibana
-    - TimeSketch
-    - Cerebro
-
 # Skadi Server Instructions  
-### Base OVF (Default settings)
-**Note: This is not recommended for Cloud instances or anything that is accessed through the internet**
-*  Access Kibana instance: 
-    *  http://\<Skadi IP address or localhost\>:5601
-*  Access TimeSketch instance: 
-    *  http://\<Skadi IP address or localhost\>:5000
-*  Access Cerebro (ElasticSearch management instance): 
-    *  http://\<Skadi IP address or localhost\>:9000
+Accessing the Skadi tools is now done through the Skadi Portal.  The portal is located via http (unless TLS is configured and then it would be https).
 
-### Base OVF with [Skadi Pack 02: Secure Networking](https://github.com/orlikoski/Skadi/wiki/Skadi-Pack-02:-Secure-Networking) (Secured with unique username and passwords)
-**Note: `your-domain.com` is the same as entered when setting up [Secure Networking Pack](https://github.com/orlikoski/Skadi/wiki/Skadi-Pack-02:-Secure-Networking) was run. If no domain was selected, use the IP address to the Skadi server. The `Secure` tag is for those that were able to implement full TLS/SSL encryption**
-*  Access TimeSketch instance: 
-    *  Secure  : `https://<your-domain.com or IP address>\`
-    *  Unsecure: `http://<your-domain.com or IP address>\`
-*  Access Kibana instance: 
-    *  Secure  : `https://<your-domain.com or IP address>\kibana`
-    *  Unsecure: `http://<your-domain.com or IP address>\kibana`
-*  Access Cerebro (ElasticSearch management instance): 
-    *  Secure  : `https://<your-domain.com or IP address>\cerebro`
-    *  Unsecure: `http://<your-domain.com or IP address>\cerebro`  
+The default location for the portal is at the root of the HTTP server at the IP address or FQDN of the server. By default the Vagrant builds will attempt to expose port 80 and 22 from the host machine to the virtual machine so `localhost` will work in that case.
+
+IP Address: http://192.168.1.1
+FQDN: http://my.server.com
+Vagrant Default: http://localhost
+
+The Skadi Portal looks something like this:
+![](https://skadivm.com/objects/images/skadi_portal.jpg?)
