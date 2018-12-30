@@ -1,3 +1,6 @@
+# UNDER CONSTRUCTION
+This has not been tested with Skadi 2019 and due to the significant differences this needs to be reworked and tested
+
 # Installing Skadi Pack: Secure Networking  
 Updates and configures the firewall to allow `http`, `https`, and `ssh` through an authenticated Nginx reverse proxy. Changes the Skadi default credentials for TimeSketch, Kibana and Cerebro (created dynamically at run time). It also provides the option to add encryption with valid TLS/SSL certificates through [Letsencrypt](https://letsencrypt.org)
 
