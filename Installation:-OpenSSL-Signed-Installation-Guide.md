@@ -4,10 +4,18 @@ This type of installation is for users with some experience with linux administr
 *  Start with Ubuntu 16.04 LTS base image
 *  Log into system with an account that has sudo privledges
 * The [buildskadi.sh](https://github.com/orlikoski/skadi/blob/master/scripts/buildskadi.sh) script downloads the signed [buildskadi.tgz](https://github.com/orlikoski/skadi/blob/master/scripts/buildskadi.tgz) file and verifies the signature using openssl. If anything interrupts the download or if the signature doesn't match then the installation exits with an error message.
-*  Start the script from a terminal using the commands below
 
+
+*  Start the script from a terminal using the commands below
 This could take anywhere from 5 - 60+ minutes depending on the speed of the internet connection
+## Usernames and Passwords made at installation time
 ```
+wget -O /tmp/buildskadi.sh https://raw.githubusercontent.com/orlikoski/skadi/master/scripts/buildskadi.sh
+sudo bash /tmp/buildskadi.sh
+```
+## Usernames and Passwords set to `skadi:skadi`
+```
+export DEFAULT_PASSWORDS="true"
 wget -O /tmp/buildskadi.sh https://raw.githubusercontent.com/orlikoski/skadi/master/scripts/buildskadi.sh
 sudo bash /tmp/buildskadi.sh
 ```
