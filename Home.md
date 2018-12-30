@@ -25,6 +25,7 @@ The following tools are combined into one platform that all work together to pro
 *  [Recommend System Specs](https://github.com/orlikoski/skadi/wiki/Recommended-System-Specifications)
 ## How do I get started using Skadi?
 *  [Importing OVA / OVF Image](https://github.com/orlikoski/Skadi/wiki/Installation:-Importing-OVA)
+*  [Vagrant Installation](https://github.com/orlikoski/Skadi/wiki/Installation-with-Vagrant-Instructions)
 *  [OpenSSL Signed Installation](https://github.com/orlikoski/skadi/wiki/Installation:-OpenSSL-Signed-Installation-Guide)
 
 ## How do I access the Skadi?
