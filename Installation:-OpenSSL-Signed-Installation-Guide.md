@@ -30,16 +30,16 @@ Skadi Setup is Complete
 The Nginx reverse proxy setup and can be accessed at http://<IP Address> or http://localhost if installed locally:
 The following are the credentials needed to access this build and are stored in /opt/skadi_credentials if run-time generated credentials was chosen: 
 
-OS Account:
-   - Username: skadi
-   - Password: <random chars>
-
 Proxy & Grafana Account:
    - Username: skadi_<random chars>
    - Password: <random chars>
 
 TimeSketch Account:
    - Username: skadi_<random chars>
+   - Password: <random chars>
+
+OS Account:
+   - Username: skadi
    - Password: <random chars>
 
 The following files have credentials used in the build process stored in them:
