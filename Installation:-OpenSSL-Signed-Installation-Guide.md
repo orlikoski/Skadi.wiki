@@ -17,7 +17,7 @@ sudo bash /tmp/buildskadi.sh
 ```
 export DEFAULT_PASSWORDS="true"
 wget -O /tmp/buildskadi.sh https://raw.githubusercontent.com/orlikoski/skadi/master/scripts/buildskadi.sh
-sudo bash /tmp/buildskadi.sh
+sudo -E bash /tmp/buildskadi.sh
 ```
   
 # Post Installation
