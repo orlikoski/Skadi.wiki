@@ -22,17 +22,19 @@ sudo -E bash /tmp/buildskadi.sh
   
 # Post Installation
 The final completion will look something like the following. Make sure to note the usernames and passwords as they will be needed to access the tools:
+
+NOTE: The OS account will only appear if the `skadi` user did not already exist
 ```
 Skadi Setup is Complete
 
 The Nginx reverse proxy setup and can be accessed at http://<IP Address> or http://localhost if installed locally:
-The following are the credentials needed to access this build: 
+The following are the credentials needed to access this build and are stored in /opt/skadi_credentials if run-time generated credentials was chosen: 
 
 OS Account:
-   - Username: skadi_<random chars>
+   - Username: skadi
    - Password: <random chars>
 
-Proxy Account:
+Proxy & Grafana Account:
    - Username: skadi_<random chars>
    - Password: <random chars>
 
@@ -40,12 +42,8 @@ TimeSketch Account:
    - Username: skadi_<random chars>
    - Password: <random chars>
 
-Grafana Account
-   - Username: skadi_<random chars>
-   - Password: <random chars>
-
-
 The following files have credentials used in the build process stored in them:
+  - /opt/skadi_credentials (only if run-time generated credentials chosen)
   - /opt/Skadi/Docker/.env
   - /opt/Skadi/Docker/skadi_dockprom/.env
 ```
