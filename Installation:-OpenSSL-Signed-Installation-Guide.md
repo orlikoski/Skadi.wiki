@@ -48,6 +48,6 @@ The following files have credentials used in the build process stored in them:
   - /opt/Skadi/Docker/skadi_dockprom/.env
 ```
 ## Setup Kibana with Skadi Default Objects (Dashboards, Visualizations, Searches, Default Pattern Index)
-In Kibana click Management -> Saved Objects -> Import and use the file that has all of the Skadi specific Dashboards/Visualizations/Searches [kibana_6.x.json](https://raw.githubusercontent.com/orlikoski/skadi/master/objects/kibana_6.x.json)  
+In Kibana click Management -> Saved Objects -> Import and use the file that has all of the Skadi specific Dashboards/Visualizations/Searches [kibana_6.x.json](https://github.com/orlikoski/Skadi/blob/master/objects/kibana_6.x.json)  
 
 This file now includes all of the saved objects as well as the default pattern index.
