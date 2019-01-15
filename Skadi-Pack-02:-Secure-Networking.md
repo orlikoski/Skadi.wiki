@@ -3,8 +3,18 @@ This add-on pack is used to upgrade the default Skadi 2019.1 installation to use
 
 The first portion of this script uses mkcert to install self-signed TLS certificates and configures the Skadi server to use TLS encryption. It then installs and configures protection from brute force authentication attacks through the use of Fail2Ban. It is configured to monitor and protect the SSH and Nginx Proxy authentication attempts.
 
-The second portion of the script is optional. It will use Certbot to obtain Letsencrypt validated TLS certificates and then replaces the existing self-signed certificates.
+The second portion of the script is optional. It will use Certbot to obtain Letsencrypt validated TLS certificates and then replaces the existing self-signed certificates.  
 
+### This script will perform the following tasks:
+  - Ask for and validate hostname to use
+  - Update Nginx to use the hostname provided
+  - Use mkcert to create  and install self-signed certs
+  - Setup and configure fail2ban
+
+### Important Notes
+The generation of the DHParam key takes a long time. Be patient.
+
+## Installation Walkthrough
 ### Log Into Skadi 2019.x
 This script, and these instructions, were written specifically for Skadi 2019.1. It is assumed that the user is executing the following commands on a machine either based on the Skadi 2019.1 OVA/Vagrant images or was built using the official, digitially signed, Skadi 2019.1 build script.
 
@@ -14,15 +24,6 @@ cd /opt/Skadi
 sudo git pull
 sudo bash /opt/Skadi/scripts/secure_networking.sh
 ```
-
-### This installation will do the following:
-  - Ask for and validate hostname to use
-  - Update Nginx to use the hostname provided
-  - Use mkcert to create  and install self-signed certs
-  - Setup and configure fail2ban
-
-## Important Notes
-The generation of the DHParam key takes a long time. Be patient.
 
 ## Self Signed vs Letsencrypt Certificates
 At the end of the first phase of the script it installs Self Signed certificates. This is perfectly fine for home and lab use.
