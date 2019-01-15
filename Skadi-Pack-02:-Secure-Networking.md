@@ -1,34 +1,29 @@
-## Skadi Pack 02: Secure Networking
-
-## Installing Skadi Pack: Secure Networking  
+# Installing Skadi Pack: Secure Networking  
 Run the following command:
 ```sudo bash /opt/Skadi/scripts/secure_networking.sh```
 
-## This installation will do the following:
-  - Ask for and validate domain name to use
-  - Update master branch to latest
-  - Setup Nginx based off the domain info provided
-  - Setup/create dhparam key
-  - Setup and configure mkcert v1.2.0 and create self-signed certs for nginx for $hostinfo, localhost, 127.0.0.1 and ::1
+# This installation will do the following:
+  - Ask for and validate hostname to use
+  - Use git to update /opt/Skadi/ master branch
+  - Update Nginx to use the hostname provided
+  - Use mkcert to create  and install self-signed certs
   - Setup and configure fail2ban
-  - Call TLS certs setup
 
-
-## Installing Skadi Pack: Secure Networking
+# Installing Skadi Pack: Secure Networking
 ```
 This installation will do the following:
   - Install and configure all prerequisites for mkcert to issue valid self-signed TLS certs
 Press any key to continue... or CTRL+C to exit (nothing has been installed)
 ```
 
-## Please enter the FQDN, IP address, or routable hostname to use (cannot be blank)
+# Please enter the FQDN, IP address, or routable hostname to use (cannot be blank)
 ```
 10.0.2.15
 Already up-to-date.
 Stopping Nginx Docker
 nginx
 
-## Setting Up Nginx using 10.0.2.15
+# Setting Up Nginx using 10.0.2.15
 
 Make the required directories and clean out existing nginx config files
 Customizing /etc/nginx/conf.d/skadi_TLS.conf
@@ -38,10 +33,10 @@ This will take a while, the dots are the progress meter. If they are still being
 Generating DH parameters, 4096 bit long safe prime, generator 2
 This is going to take a long time
 ..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
-## Nginx configuration for enabling TLS is complete
+# Nginx configuration for enabling TLS is complete
 ```
 
-## Installing mkcert
+# Installing mkcert
 ```
 Get:1 http://security.ubuntu.com/ubuntu xenial-security InRelease [107 kB]
 Hit:2 https://download.docker.com/linux/ubuntu xenial InRelease                 
@@ -78,7 +73,7 @@ Saving to: ‘/usr/local/bin/mkcert’
 2019-01-14 19:39:25 (6.32 MB/s) - ‘/usr/local/bin/mkcert’ saved [4468473/4468473]
 ```
 
-## Mkcert has been installed
+# Mkcert has been installed
 ```
 Creating Self Signed Certificates for 127.0.0.1 localhost 10.0.2.15 ::1
 
@@ -109,7 +104,7 @@ timesketch is up-to-date
 Recreating nginx ... done
 ```
 
-## Installing fail2ban
+# Installing fail2ban
 ```
 Hit:1 http://us.archive.ubuntu.com/ubuntu xenial InRelease
 Get:2 http://security.ubuntu.com/ubuntu xenial-security InRelease [107 kB]
