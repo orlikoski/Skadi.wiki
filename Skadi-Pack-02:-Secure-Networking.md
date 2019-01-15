@@ -41,13 +41,18 @@ complete the installation process.
 Type Yes to continue or No to stop the script: 
 ```
 
-# Use the following commands to start `install_tls_certs.sh` (if running separately):  
+### Choosing No
+The script ends
+
+### Choosing Yes
+NOTE: This script is located at `/opt/Skadi/scripts/install_tls_certs.sh` and can be run separately after `secure_networking.sh` has already been run. 
+
 ```
 cd /opt/Skadi
 sudo git pull
 sudo bash /opt/Skadi/scripts/install_tls_certs.sh
 ```
-### Questions
+### LetsEncrypt Questions
 There will be questions to answer and provide the information to continue
 ```
 Enter email address (used for urgent renewal and security notices) (Enter 'c' to
@@ -64,7 +69,50 @@ encrypting the web, EFF news, campaigns, and ways to support digital freedom.
 (Y)es/(N)o:
 ```
 
+### Successful Results <my.example.com>
+If it looks anything other than like this then some troubleshooting is required
+```
+Obtaining a new certificate
+Performing the following challenges:
+http-01 challenge for my.example.com
+Using the webroot path /var/www for all unmatched domains.
+Waiting for verification...
+Cleaning up challenges
 
+IMPORTANT NOTES:
+ - Congratulations! Your certificate and chain have been saved at:
+   /etc/letsencrypt/live/my.example.com/fullchain.pem
+   Your key file has been saved at:
+   /etc/letsencrypt/live/my.example.com/privkey.pem
+   Your cert will expire on 2019-04-14. To obtain a new or tweaked
+   version of this certificate in the future, simply run certbot
+   again. To non-interactively renew *all* of your certificates, run
+   "certbot renew"
+ - Your account credentials have been saved in your Certbot
+   configuration directory at /etc/letsencrypt. You should make a
+   secure backup of this folder now. This configuration directory will
+   also contain certificates and private keys obtained by Certbot so
+   making regular backups of this folder is ideal.
+ - If you like Certbot, please consider supporting our work by:
+
+   Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
+   Donating to EFF:                    https://eff.org/donate-le
+
+Stopping Nginx Docker
+nginx
+
+Updating the /etc/nginx/conf.d/ to use letsencrypt certificates
+Staring nginx container
+nginx
+Nginx Docker container has been restarted and changes applied
+
+Letsencrypt has been used to install valid TLS certificates
+  - Certificates are stored in /etc/nginx/certs/letsencrypt/live/my.example.com/
+
+For further info on Letsencrypt certs please see: https://letsencrypt.org/
+
+Visit https://my.example.com to verify installation
+```
 
 
 
