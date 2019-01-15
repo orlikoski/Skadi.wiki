@@ -9,7 +9,7 @@ The second portion of the script is optional. It will use Certbot to obtain Lets
   - Ask for and validate hostname to use
   - Update Nginx to use the hostname provided
   - Use mkcert to create  and install self-signed certs
-  - Setup and configure fail2ban
+  - Install and configure fail2ban
 
 ### Important Notes
 The generation of the DHParam key takes a long time. Be patient.
