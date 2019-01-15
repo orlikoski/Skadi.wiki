@@ -1,4 +1,4 @@
-# Installing Skadi Pack: Secure Networking  
+# Purpose 
 This add-on pack is used to upgrade the default Skadi 2019.1 installation to use either self-signed or Letsencrypt provided TLS certificates. 
 
 The first portion of this script uses mkcert to install self-signed TLS certificates and configures the Skadi server to use TLS encryption. It then installs and configures protection from brute force authentication attacks through the use of Fail2Ban. It is configured to monitor and protect the SSH and Nginx Proxy authentication attempts.
@@ -23,7 +23,7 @@ sudo bash /opt/Skadi/scripts/secure_networking.sh
 ## Important Notes
 The generation of the DHParam key takes a long time. Be patient.
 
-# Self Signed vs Letsencrypt Certificates
+## Self Signed vs Letsencrypt Certificates
 At the end of the first phase of the script installs Self Signed certificates. This is perfectly fine for home and lab use.
 
 Internet facing, publicly accessible machines (such as cloud instances) should continue to the second phase where valid TLS certificates are issued from Letsencrypt replace the self signed certificates.
