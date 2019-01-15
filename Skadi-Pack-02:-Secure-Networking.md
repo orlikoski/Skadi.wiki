@@ -15,7 +15,6 @@ sudo bash /opt/Skadi/scripts/secure_networking.sh
 
 ### This installation will do the following:
   - Ask for and validate hostname to use
-  - Use git to update /opt/Skadi/ master branch
   - Update Nginx to use the hostname provided
   - Use mkcert to create  and install self-signed certs
   - Setup and configure fail2ban
