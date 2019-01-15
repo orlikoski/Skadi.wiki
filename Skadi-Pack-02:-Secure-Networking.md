@@ -5,6 +5,8 @@ The first portion of this script uses mkcert to install self-signed TLS certific
 
 The second portion of the script is optional. It will use Certbot to obtain Letsencrypt validated TLS certificates and then replaces the existing self-signed certificates.
 
+### Log Into Skadi 2019.x
+This script, and these instructions, were written specifically for Skadi 2019.1. It is assumed that the user is executing the following commands on a machine either based on the Skadi 2019.1 OVA/Vagrant images or was built using the official, digitially signed, Skadi 2019.1 build script.
 
 ### Use the following commands to start `secure_networking.sh` :  
 ```
