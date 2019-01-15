@@ -6,7 +6,7 @@ The first portion of this script uses mkcert to install self-signed TLS certific
 The second portion of the script is optional. It will use Certbot to obtain Letsencrypt validated TLS certificates and then replaces the existing self-signed certificates
 
 
-### Use the following commands to start the script :  
+### Use the following commands to start `secure_networking.sh` :  
 ```
 cd /opt/Skadi
 sudo git pull
@@ -41,6 +41,28 @@ complete the installation process.
 Type Yes to continue or No to stop the script: 
 ```
 
+# Use the following commands to start `install_tls_certs.sh` (if running separately):  
+```
+cd /opt/Skadi
+sudo git pull
+sudo bash /opt/Skadi/scripts/install_tls_certs.sh
+```
+### Questions
+There will be questions to answer and provide the information to continue
+```
+Enter email address (used for urgent renewal and security notices) (Enter 'c' to
+cancel):
+```
+and
+```
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Would you be willing to share your email address with the Electronic Frontier
+Foundation, a founding partner of the Let's Encrypt project and the non-profit
+organization that develops Certbot? We'd like to send you email about our work
+encrypting the web, EFF news, campaigns, and ways to support digital freedom.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+(Y)es/(N)o:
+```
 
 
 
