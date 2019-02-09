@@ -10,7 +10,7 @@ The CyLR tool can assist with collecting data from Windows hosts but any tool ca
 ## CyLR Collection Example
 To execute CyLR on the host to SFTP the data directly to the Skadi use the following command:  
 ```
-CyLR.exe -u skadi -p skadi -s <Skadi IP address> -m
+CyLR.exe -u skadi -p skadi -s <Skadi IP address> 
 ```
 
 Sample output
