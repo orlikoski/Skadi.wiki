@@ -18,7 +18,12 @@ __Step 3:__ Update TimeSketch config file to newer format
  sudo sed -i s/NEO4J_PASSWORD =.*^/NEO4J_PASSWORD = ''/g /etc/timesketch.conf
  sudo sed -i s"/NEO4J_PASSWORD =.*/NEO4J_PASSWORD = \'\'"/g /etc/timesketch.conf
 ```  
-__Step 4:__ Install CDQR Docker and the CDQR Docker helper script
+__Step 4:__ Keep Postgres v10 to preserve data
+```
+sudo sed -i "s/postgres:11/postgres:10/g" /opt/Skadi/Docker/docker-compose.yml
+``` 
+
+__Step 5:__ Install CDQR Docker and the CDQR Docker helper script
 ```
 docker pull aorlikoski/cdqr:4.4.0
 sudo curl -o /usr/local/bin/cdqr https://raw.githubusercontent.com/orlikoski/CDQR/master/Docker/cdqr
