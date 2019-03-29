@@ -8,7 +8,7 @@ __Step 2:__ Download the latest docker-compose.yml file and rebuild
 ```
 cd /opt/Skadi/Docker
 docker-compose down
-sudo curl -o /opt/Skadi/Docker/docker-compose.yml https://raw.githubusercontent.com/orlikoski/Skadi/master/Docker/docker-compose.yml
+sudo curl -O /opt/Skadi/Docker/docker-compose.yml https://raw.githubusercontent.com/orlikoski/Skadi/master/Docker/docker-compose.yml
 echo HEAP_SIZE=1g | sudo tee -a /opt/Skadi/Docker/.env
 docker-compose up -d
 ```
