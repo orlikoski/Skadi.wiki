@@ -3,7 +3,7 @@
 _**Note: Skadi was formerly known as CCF-VM**_  
   
 # Common Questions  
-## What are the Included Tools with both Desktop and Server?
+## What are the Included Tools with Skadi?
 The following tools are combined into one platform that all work together to provide everyone with the ability to collect data, convert the bits and bytes to words and numbers, and analyze the results quickly and easily. All of this enables the ability to rapidly hunt for host based evidence of a malicious activities.
  - Plaso 
  - Docker 
@@ -13,12 +13,11 @@ The following tools are combined into one platform that all work together to pro
  - ElasticSearch 
  - Nginx 
  - Grafana 
- - Cerebro 
+ - Portainer
  - Redis 
  - Neo4j 
  - Postgres 
  - skadi_cyberchef 
- - skadi_dockprom 
  - skadi_timesketch
 
 ## What are the recommended system specs?
