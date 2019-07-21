@@ -18,7 +18,7 @@ Use the appropriate helper script (Powershell and Bash versions of each)
   * Stop Skadi and not lose data | `stop_skadi.sh / stop_skadi.ps1`
   * Reset Skadi, destroy data    | `reset_skadi.sh / reset_skadi.ps1`
 
-## Windows Starting Examples
+## Windows Examples
 ### Starting
 ```
 cd ~
@@ -36,7 +36,7 @@ powershell -ExecutionPolicy Bypass .\stop_skadi.ps1
 cd ~/Skadi/Docker
 powershell -ExecutionPolicy Bypass .\reset_skadi.ps1
 ```
-## MacOS / Linux Starting Examples
+## MacOS / Linux Examples
 ### Starting
 ```
 cd ~
