@@ -58,3 +58,6 @@ bash reset_skadi.sh
 # Accessing the Web UI's
   * The default configuration provided redirects to port 80 of the host machine
   * Open a web browser on the host machine and go to [http://localhost](http://localhost) to see the Skadi Portal
+
+# How to Process Data?
+  - Use the [CDQR Docker Helper Scripts](https://github.com/orlikoski/CDQR/tree/master/Docker)
