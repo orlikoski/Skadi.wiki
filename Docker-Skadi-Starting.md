@@ -12,7 +12,7 @@ The following ports need to be open and available for Skadi
 ## 3 - Easy Steps
 Clone the Skadi Git repository  
 Navigate to the Skadi/Docker directory  
-Use the appropriate helper script (Windows Powershell and Bash versions of each)
+Use the appropriate helper script (Powershell and Bash versions of each)
 
   * Start Skadi                  | `start_skadi.sh / start_skadi.ps1`
   * Stop Skadi and not lose data | `stop_skadi.sh / stop_skadi.ps1`
