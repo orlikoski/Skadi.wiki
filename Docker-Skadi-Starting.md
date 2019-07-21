@@ -5,7 +5,6 @@ This is great for existing systems that already have Docker installed and do not
 
 ## IMPORTANT
 The following ports need to be open and available for Skadi
-  * 22 - SSH
   * 80 - Web Portal
   * 5432 - Postgres
   * 9200 - ElasticSearch
@@ -19,26 +18,43 @@ Use the appropriate helper script (Windows Powershell and Bash versions of each)
   * Stop Skadi and not lose data | `stop_skadi.sh / stop_skadi.ps1`
   * Reset Skadi, destroy data    | `reset_skadi.sh / reset_skadi.ps1`
 
+## Windows Starting Examples
+### Starting
+```
+cd ~
+git clone https://github.com/orlikoski/Skadi.git
+cd Skadi\Docker
+powershell -ExecutionPolicy Bypass .\start_skadi.ps1
+```
+### Stopping
+```
+cd ~/Skadi/Docker
+powershell -ExecutionPolicy Bypass .\stop_skadi.ps1
+```
+### Resetting 
+```
+cd ~/Skadi/Docker
+powershell -ExecutionPolicy Bypass .\reset_skadi.ps1
+```
 ## MacOS / Linux Starting Examples
 ### Starting
 ```
 cd ~
 git clone https://github.com/orlikoski/Skadi.git
 cd Skadi/Docker
-bash start_skadi.
-mkdir ~/skadi_server_vagrant # make a working directory
-cd ~/skadi_server_vagrant # move to that working directory
-curl -o ~/skadi_server_vagrant/Vagrantfile https://raw.githubusercontent.com/orlikoski/Skadi/master/Vagrant/skadi_server/virtualbox/Vagrantfile
+bash start_skadi.sh
 ```
 ### Stopping
 ```
-
+cd ~/Skadi/Docker
+bash stop_skadi.sh
 ```
 ### Resetting 
 ```
-
+cd ~/Skadi/Docker
+bash reset_skadi.sh
 ```
 
 # Accessing the Web UI's
-  * The default configuration provided redirects port 80 of the VM to port 80 of the host machine (this is configurable via the Vagrantfile but not work if not port 80 due to how nginx is configured)
-  * For Skadi Server and Desktop open a web browser on the host machine and go to [http://localhost](http://localhost) and Skadi Desktop will open the VM to login with the skadi user with a GUI
+  * The default configuration provided redirects to port 80 of the host machine
+  * Open a web browser on the host machine and go to [http://localhost](http://localhost) to see the Skadi Portal
