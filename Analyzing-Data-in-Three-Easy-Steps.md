@@ -53,22 +53,26 @@ The best practice is to put all of the artifacts into one folder (or zip file).
 ## Examples of using CDQR to process the data and output to into Elasticsearch
 If the data is from a windows host, in a .zip file, “example_hostname.zip”, then use the following command
 ```
-cdqr.py example_hostname.zip -p win --max_cpu -z --es example_index
+cdqr in:example_hostname.zip out:Results -p win --max_cpu -z --es example_index
 ```
 If the data is from a windows host, in a directory, “example_dirname”, then use the following command
 ```
-cdqr.py example_dirname -p win --max_cpu --es example_index
+cdqr in:example_dirname out:Results -p win --max_cpu --es example_index
 ```
 If the data is from a mac host, is a forensic image file(s) then use the following command
 ```
-cdqr.py example_dirname/example_hostname.E01 -p mac --max_cpu --es example_index
+cdqr in:example_dirname/example_hostname.E01 out:Results -p mac --max_cpu --es example_index
 ```
 
 ## Successful example output from CDQR
 ```
-CDQR Version: 3.0
-Plaso Version: 1.5
-Using parser: win
+Assigning CDQR to the host network
+The Docker network can be changed by modifying the "DOCKER_NETWORK" environment variable
+Example (default Skadi mode): $env:DOCKER_NETWORK = "host"
+Example (use other Docker network): $env:DOCKER_NETWORK = "skadi-backend"
+docker run --network host  -v 'E:\GitHub\CDQR\Docker\cdqr.ps1:/data/GitHub/CDQR/Docker/cdqr.ps1' aorlikoski/cdqr:5.0.0 -y '/data/GitHub/CDQR/Docker/cdqr.ps1'
+CDQR Version: 5.0
+Plaso Version: 20190331
 Number of cpu cores to use: 8
 Source data: Sample_data
 Destination Folder: Results
