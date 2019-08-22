@@ -1,3 +1,5 @@
+# UNDER CONSTRUCTION - THIS IS NOT COMPATIBLE WITH CDQR HELPER SCRIPTS IN SKADI 2019.3 AND NEWER
+# WILL UPDATE AS SOON AS POSSIBLE BUT PLEASE SEE [Analyzing Data in Three Easy Steps](https://github.com/orlikoski/Skadi/wiki/Analyzing-Data-in-Three-Easy-Steps) 
 ## This page provides the information required to
 * Obtain a sample disk image
 * Use CDQR to process the disk image (multiple options)
