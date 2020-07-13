@@ -59,9 +59,13 @@ If the data is from a windows host, in a directory, “example_dirname”, then 
 ```
 cdqr in:example_dirname out:Results -p win --max_cpu --es example_index
 ```
-If the data is from a mac host, is a forensic image file(s) then use the following command
+If the data is from a mac host, is a forensic image file (E01, E02, E03, etc.) and only contains 1 file then use the following command
 ```
 cdqr in:example_dirname/example_hostname.E01 out:Results -p mac --max_cpu --es example_index
+```
+If the data is from a mac host, is a forensic image file (E01, E02, E02, etc.) and it contains multiple files then using the following command
+```
+cdqr in:example_dirname/ out:Results -p mac --max_cpu --es example_index
 ```
 
 ## Successful example output from CDQR

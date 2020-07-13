@@ -8,4 +8,4 @@ FQDN: http://my.server.com
 Vagrant Default: http://localhost
 
 The Skadi Portal looks something like this:
-![](https://skadivm.com/objects/images/skadi_portal.jpg?)
+![](https://github.com/orlikoski/Skadi/blob/master/objects/images/skadi_portal.png)
