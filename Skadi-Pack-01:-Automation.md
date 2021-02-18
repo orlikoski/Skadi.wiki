@@ -1,7 +1,7 @@
 # Installing Skadi Pack: Automation
 ## Download and execute the installation script with the following commands
 ```
-wget -O /tmp/automation.sh https://raw.githubusercontent.com/orlikoski/Skadi/master/scripts/automation.sh
+wget -O /tmp/automation.sh https://raw.githubusercontent.com/orlikoski/Skadi/main/scripts/automation.sh
 bash /tmp/automation.sh
 ```
 
