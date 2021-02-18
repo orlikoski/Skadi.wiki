@@ -10,14 +10,14 @@
   ```
 mkdir ~/skadi_server_vagrant # make a working directory
 cd ~/skadi_server_vagrant # move to that working directory
-curl -o ~/skadi_server_vagrant/Vagrantfile https://raw.githubusercontent.com/orlikoski/Skadi/master/Vagrant/skadi_server/virtualbox/Vagrantfile
+curl -o ~/skadi_server_vagrant/Vagrantfile https://raw.githubusercontent.com/orlikoski/Skadi/main/Vagrant/skadi_server/virtualbox/Vagrantfile
   ```
 
 ### VMWare Example
   ```
 mkdir ~/skadi_server_vagrant # make a working directory
 cd ~/skadi_server_vagrant # move to that working directory
-curl -o ~/skadi_server_vagrant/Vagrantfile https://raw.githubusercontent.com/orlikoski/Skadi/master/Vagrant/skadi_server/vmware/Vagrantfile
+curl -o ~/skadi_server_vagrant/Vagrantfile https://raw.githubusercontent.com/orlikoski/Skadi/main/Vagrant/skadi_server/vmware/Vagrantfile
   ```
 
 ## Start the Vagrant version of Skadi
